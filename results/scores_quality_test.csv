@@ -1,0 +1,1630 @@
+essay_id,prompt,teacher,predicted
+423A1CA112E2,Phones and driving,3,3.2400825
+A8445CABFECE,Phones and driving,3,2.7002168
+6B4F7A0165B9,Phones and driving,4,3.370097
+E05C7F5C1156,Phones and driving,4,3.9905682
+50B3435E475B,Phones and driving,4,3.551669
+DBF7EB6A9E02,Phones and driving,5,3.8281105
+810B70E80E1D,Phones and driving,4,3.7080586
+CE98789F502B,Phones and driving,4,4.089795
+A97DE0D49AEA,Phones and driving,3,3.6588964
+48D3F4243F0F,Phones and driving,2,3.2192283
+AC594194F01C,Phones and driving,2,2.2913098
+4F0E197053FF,Phones and driving,4,4.7265697
+C3811E7F1750,Phones and driving,3,2.911118
+86C1ED49C35F,Phones and driving,3,2.4232914
+019328A0D7A3,Phones and driving,6,4.185526
+4B6C254FEE39,Phones and driving,4,4.729582
+F054050F442F,Phones and driving,3,3.1785142
+4C30EEDA3A8F,Phones and driving,4,3.2842848
+20FD63F49519,Phones and driving,4,4.583846
+21730F71662E,Phones and driving,4,3.695945
+A783D3241786,Phones and driving,5,3.6237106
+DE628D1F2F9D,Phones and driving,4,3.1792557
+1B1FA8C3F4F9,Phones and driving,4,3.8218427
+2E98ECF2CA61,Phones and driving,4,4.1907644
+D0CBBD43827C,Phones and driving,5,4.2477245
+E34D7384EE70,Phones and driving,4,2.9765747
+CC296299ABA4,Phones and driving,5,4.339283
+62644C50869C,Phones and driving,4,3.7179477
+D7D83D1EBFDB,Phones and driving,3,2.3872023
+7E29804EE125,Phones and driving,3,3.4273908
+1CCC2C060AA2,Phones and driving,3,2.619244
+0421128DEE6C,Phones and driving,4,3.2073085
+42048FB6EC2B,Phones and driving,4,3.602866
+7FF6281EC288,Phones and driving,4,3.2837374
+5B8AD3907163,Phones and driving,3,2.561587
+89808E74DDC5,Phones and driving,5,4.159395
+77FADB16D0F4,Phones and driving,4,3.243611
+2F2607C7D8F7,Phones and driving,5,3.694644
+B7F586D0260C,Phones and driving,3,3.1370797
+326B272D36A0,Phones and driving,4,3.737139
+4B30291A725D,Phones and driving,4,4.9234548
+4662057D0A77,Phones and driving,3,3.8652499
+E527586F851C,Phones and driving,3,3.047002
+5F1CF4B91975,Phones and driving,4,3.055877
+F425F44374DD,Phones and driving,4,3.702451
+5613F9FB2154,Phones and driving,4,4.3043647
+D14A82EE41BF,Phones and driving,5,4.1875143
+8BFC5B17C5AF,Phones and driving,3,3.046362
+077DD935321C,Phones and driving,4,3.636273
+AA994A6CAF65,Phones and driving,4,4.335833
+6A2F708CAA8B,Phones and driving,4,3.5571246
+D59E1F10092B,Phones and driving,4,3.393904
+354946A1CA46,Phones and driving,5,4.327389
+F3E71A1A4F8B,Phones and driving,4,3.4697661
+DA1C845AB04A,Phones and driving,3,2.8000984
+743904BAD7E5,Phones and driving,5,3.779584
+3828201E7783,Phones and driving,3,2.6816258
+C30B52D6E340,Phones and driving,3,2.7387567
+57E2E8E20B45,Phones and driving,3,2.4694626
+1D35A6980E7F,Phones and driving,4,3.4762535
+41EF348E3016,Phones and driving,3,2.4309852
+9F5A37599E7B,Phones and driving,4,3.2702274
+40CC76613B2D,Phones and driving,4,4.139429
+4000B8222A07,Phones and driving,3,3.1682627
+2022539CFE3E,Phones and driving,5,4.1514544
+15128715053E,Phones and driving,3,3.283528
+E3830AB95CD7,Phones and driving,5,4.0843635
+E92185894096,Phones and driving,4,4.242869
+9B45D0A9E4C0,Phones and driving,4,3.4643018
+3DCD0C034E88,Phones and driving,4,3.6253471
+C7A316555DF7,Phones and driving,4,3.2569518
+C161EEA83234,Phones and driving,3,2.8717008
+6B2C2AFDFC90,Phones and driving,5,3.9165413
+2C42788D171D,Phones and driving,4,3.3858457
+D5D31918A943,Phones and driving,5,3.6598377
+B0E93CC3E195,Phones and driving,4,3.3875432
+66BD5DA864C8,Phones and driving,4,3.6276615
+5FD1A8FB7F6C,Phones and driving,4,3.579428
+29F3D2561639,Phones and driving,4,3.3552496
+CB86EB780CF1,Phones and driving,5,3.6300917
+9FCC32B37608,Phones and driving,3,3.1519597
+46425944AD00,Phones and driving,4,4.277805
+4B361B943DFD,Phones and driving,3,3.9283824
+DE01C3FDCA0A,Phones and driving,5,4.1071053
+9DD7A21F7329,Phones and driving,5,4.1959724
+570D8769BE33,Phones and driving,4,3.3930926
+63E8EF40EF1D,Phones and driving,5,4.228055
+AC71A062B952,Phones and driving,4,4.137211
+97CF45004451,Phones and driving,4,2.9309928
+E3ED7398948E,Phones and driving,5,4.0354266
+2DFFBEFF2B10,Phones and driving,3,2.5505211
+E5E3385C072A,Phones and driving,4,4.3490677
+2E2C32380220,Phones and driving,4,4.1784678
+6926AE8EDFD6,Phones and driving,5,4.8184967
+006FCE4404E3,Phones and driving,4,3.7926402
+F068FD4A28D5,Phones and driving,2,3.059945
+3EE7CF68EFAA,Phones and driving,3,3.1929088
+3C5FF86E8D90,Phones and driving,5,3.9734163
+B8EB9AC4606F,Phones and driving,4,2.9847143
+9996C0482579,Phones and driving,4,3.8370173
+3B463A4C358F,Phones and driving,3,3.8255153
+75A181667B98,Phones and driving,5,3.0516362
+D036DAA5DC63,Phones and driving,3,2.885477
+8B145217B17B,Phones and driving,3,2.517335
+D6AAE9DC566D,Phones and driving,4,3.8335214
+CBEEDF9495E2,Phones and driving,3,2.5879984
+47185B1F5C2A,Phones and driving,3,2.802999
+159FF32192C1,Phones and driving,5,3.7451782
+EE58AD6297E3,Phones and driving,4,3.699172
+45FB831B9EFA,Phones and driving,5,4.127986
+372F4B66B279,Phones and driving,5,4.1767564
+80A47F12C215,Phones and driving,4,3.7225993
+9CDD382C7FD0,Phones and driving,4,3.7720456
+812B06A6EFC4,Phones and driving,4,3.0385926
+8DB4751C05A1,Phones and driving,3,3.0983083
+0300455258CB,Phones and driving,2,2.3218172
+BFA4685DCDC6,Phones and driving,4,4.1087737
+B67C452749B8,Phones and driving,5,3.9798663
+6CC267680CD2,Phones and driving,5,3.8545961
+65CD7CF594DB,Phones and driving,3,3.2365966
+07E4962801FC,Phones and driving,3,2.9624043
+E86C6679AAF2,Phones and driving,3,2.454908
+102491185DE3,Phones and driving,4,3.737671
+60E368CF51B8,Phones and driving,4,3.2417312
+6DE03443CD95,Phones and driving,3,3.1000676
+C2135455106D,Phones and driving,3,2.4510555
+D0B25FD48780,Phones and driving,4,3.520102
+E7C2FE6B860D,Phones and driving,4,4.137329
+42BCE55192A0,Phones and driving,4,3.2626371
+F92664C55FBB,Phones and driving,2,3.9594076
+6CD55BD836C3,Phones and driving,3,2.6108904
+F91704A35E31,Phones and driving,4,3.527249
+A89E289BE3EC,Phones and driving,4,3.493146
+3D1C987B7AB2,Phones and driving,4,3.76222
+2B49B48C3B2C,Phones and driving,4,3.583192
+CED57435BA0B,Phones and driving,4,3.6139486
+37334F0182B8,Phones and driving,3,2.4525065
+4F308AFCC759,Phones and driving,5,4.0888443
+5E0A963CC199,Phones and driving,3,3.0083795
+8FE8D9C4D122,Phones and driving,4,3.7136292
+D236B403D7EE,Phones and driving,3,2.673952
+BCDD31180F50,Phones and driving,3,2.7501864
+BA8A33501B62,Phones and driving,2,2.1806579
+88808F360054,Phones and driving,5,4.3292313
+FA5CE3A393CF,Phones and driving,5,4.4222875
+75AADDF98A77,Phones and driving,6,3.9606557
+548A0120A1CA,Phones and driving,5,4.1434164
+BEDE9BA3773B,Phones and driving,5,4.3208833
+E3C8416D1A46,Phones and driving,3,3.122337
+952F78B59D87,Phones and driving,3,3.1855743
+5836F167C056,Phones and driving,3,3.3256688
+F83073754B6E,Phones and driving,4,3.9326923
+D7CA38DCCAF5,Phones and driving,4,3.6954234
+C2E33FCEC470,Phones and driving,4,3.2130604
+2FAD5F89D267,Phones and driving,4,3.283392
+4B9EE24A57EB,Phones and driving,4,4.840956
+367111CA290A,Phones and driving,4,3.8794684
+88B8F8666DA0,Phones and driving,2,3.4416444
+C2842810D3F4,Phones and driving,3,3.7383175
+0BED0C651932,Phones and driving,5,4.279375
+49D008420FDE,Phones and driving,3,3.094076
+780F45FB6F2D,Phones and driving,4,3.592548
+F1860C4149BF,Phones and driving,3,3.1263986
+F2FA6B69F481,Phones and driving,2,1.7884858
+B883B02C3638,Phones and driving,3,2.0187185
+4E1C636ABEAD,Phones and driving,2,3.5761843
+85B22ACB7FBC,Phones and driving,3,3.2648375
+C0EF97669300,Phones and driving,3,2.3816934
+29DD536C98FA,Phones and driving,4,3.5534656
+D30E609DA439,Phones and driving,3,3.0893269
+0027FC00C35B,Phones and driving,6,3.313191
+81F537995AC6,Phones and driving,3,2.1398149
+6F101B276EB1,Phones and driving,3,3.3014543
+CBB6B78B7E7D,Phones and driving,4,3.1868243
+F4A2ED61E8CA,Phones and driving,4,3.3707354
+4886EA04CCB8,Phones and driving,4,3.3207538
+28E2327785FC,Phones and driving,5,4.0377626
+02DD203E0599,Phones and driving,3,2.9387705
+2D49C0B1DE8E,Phones and driving,4,3.949338
+7ACEACD37436,Phones and driving,4,3.7871552
+10B14FD9E811,Phones and driving,5,3.6517713
+B7EF8F40B761,Phones and driving,3,3.3199763
+A237B06D5FFF,Phones and driving,4,3.420903
+DD92C238873F,Phones and driving,3,2.6292357
+C9A11B5CEEAD,Phones and driving,4,3.7179332
+E5F929B40FB9,Phones and driving,4,4.005263
+2C66292169DC,Phones and driving,3,3.0203302
+5B9D21C6B379,Phones and driving,4,4.1588035
+2FB13DEA0047,Phones and driving,4,4.5148373
+72E99FD177CC,Phones and driving,3,3.301725
+6C8D8C5145DB,Phones and driving,4,3.459887
+A6527612255D,Phones and driving,3,2.8578005
+7EA3E3CAB822,Phones and driving,4,3.2232778
+2513771E4659,Phones and driving,2,2.925304
+36BE571760C0,Phones and driving,5,4.412757
+A77A02D1BD00,Phones and driving,3,2.7413301
+E362A8296E6F,Phones and driving,5,3.8667533
+8E4D2C7A75EF,Phones and driving,4,3.7033153
+838BAD699C4E,Phones and driving,3,3.2130942
+A2A4548C52DA,Phones and driving,4,4.0101514
+6D2AD3027292,Phones and driving,5,3.929607
+16FE5612C66E,Phones and driving,6,4.0024757
+62185A8460AB,Phones and driving,3,2.5685005
+2F5CC78714C6,Phones and driving,3,3.0885835
+B60A2DC4B93C,Phones and driving,4,4.139986
+D6D8305B85C3,Phones and driving,6,4.2328095
+A2B0C80404FD,Phones and driving,4,3.0910504
+BB2744686A59,Phones and driving,4,3.3369024
+A9406C031440,Phones and driving,2,2.2345393
+44FA8A8A18F0,Phones and driving,4,4.718261
+5DD3A198CF10,Phones and driving,5,4.8507075
+7D1D5A567625,Phones and driving,4,4.0457845
+B0A19F407570,Phones and driving,5,3.8854938
+A43D4896E15A,Phones and driving,2,2.5538635
+76CE958B4DA1,Phones and driving,3,3.0232363
+B240AC102237,Phones and driving,4,3.16176
+D1D38775CCFC,Phones and driving,3,3.3570068
+DBFDE71814F3,Phones and driving,3,2.8435583
+242180B4B196,Phones and driving,5,4.0633264
+12BD6AF88485,Phones and driving,4,4.1694145
+4.45649E+11,Phones and driving,3,4.2098136
+C20A6EB7FBCA,Phones and driving,3,2.256485
+A0481D628BFA,Phones and driving,5,3.4223099
+A846B232FB69,Phones and driving,4,4.4354997
+1E85D46252A4,Phones and driving,4,3.4970994
+7422D711C2FC,Phones and driving,4,4.1797624
+D0D7E09A5578,Phones and driving,3,3.3516936
+D8013F49DE51,Phones and driving,3,2.7942114
+44D71C1389EB,Phones and driving,3,3.187298
+C887E63C503F,Phones and driving,4,3.190047
+9741343661EE,Phones and driving,6,4.176451
+0F1B167D414E,Phones and driving,5,4.0927744
+C31520FB6759,Phones and driving,3,2.5138333
+4E4A1AF223C3,Phones and driving,6,4.688457
+236C5B5C92CB,Phones and driving,4,4.1879573
+4025A22C57CD,Phones and driving,4,4.205703
+46F64048E5F5,Phones and driving,4,3.0820937
+8BBA4BC818BA,Phones and driving,3,2.6701543
+3D16AB37AA84,Phones and driving,4,4.400484
+BD608B2E9079,Phones and driving,3,2.6764214
+14F71871BF94,Phones and driving,4,3.6917882
+72677430EC9A,Phones and driving,3,2.9062593
+C2FD2B14609F,Phones and driving,4,3.2503028
+A73DDFFFA74E,Phones and driving,3,3.4728565
+5D9E0DFDFCA4,Phones and driving,3,2.9704485
+C74A8A9D2914,Phones and driving,4,3.9320488
+654CDF72C8C8,Phones and driving,5,3.893974
+91C1E1BA845E,Phones and driving,4,3.6757715
+4D4A2F5E1948,Phones and driving,4,4.022283
+32BA5D58DE5C,Phones and driving,5,3.9065068
+C3422BCCE00F,Phones and driving,3,3.2155502
+9B21F354EAE6,Phones and driving,6,4.220172
+6FCAA7BE2809,Phones and driving,5,3.6980262
+08365867DCBE,Phones and driving,3,2.856682
+BB6793327D1C,Phones and driving,4,3.3711953
+4BC206F5ECB2,Phones and driving,5,3.9897249
+3FCC179594CD,Phones and driving,6,4.5271287
+D03194D9A636,Phones and driving,3,3.1351397
+1B4AFEB6E86E,Phones and driving,5,3.7603042
+A075A1335A25,Phones and driving,4,3.6687133
+5DB8A82159CD,Phones and driving,4,3.271018
+B18FB042DEDD,Phones and driving,6,4.5464115
+AAE4139C25E1,Phones and driving,4,3.313821
+6A19DD2DC494,Phones and driving,3,2.9038734
+6BF54A9F8383,Phones and driving,5,3.1266184
+624C6DBE6FE2,Phones and driving,3,3.9479039
+7F8B9334F059,Phones and driving,3,3.2654877
+B93B3ABAA7F5,Phones and driving,4,3.7996461
+95F86DB6E14E,Phones and driving,3,2.699779
+40FA776C577A,Phones and driving,5,3.7497017
+E223E52018C1,Phones and driving,5,3.6006155
+3D9B0E767D8C,Phones and driving,4,3.4737368
+258C8CB1D40C,Phones and driving,5,3.5863829
+7141A05513D9,Phones and driving,4,3.8312788
+240804F8C4B8,Phones and driving,5,4.031769
+D778E2E477F1,Phones and driving,4,4.008832
+D3F5538F3BAB,Phones and driving,4,3.5453517
+6FB96EE78D6F,Phones and driving,4,3.1773386
+82D32B4D6852,Phones and driving,3,2.682096
+073E963CCF0C,Phones and driving,3,3.410502
+BE34F8528793,Phones and driving,4,3.3681965
+416F88A6C1E5,Phones and driving,3,2.3823297
+FE72572BE11A,Phones and driving,3,3.324283
+7FD1D968F2E1,Phones and driving,5,3.735448
+CE4D858F94BF,Phones and driving,3,2.9058537
+0943248DA301,Phones and driving,4,4.3460116
+351D13492B8C,Phones and driving,4,4.0270357
+2BBF45BAE4D1,Phones and driving,3,3.797721
+CA35ACF73786,Phones and driving,4,3.0800457
+2EF032342D07,Phones and driving,6,4.975085
+4935331A535E,Phones and driving,4,3.9087784
+3F400A7BC136,Phones and driving,5,3.7278888
+2538AD63C9AA,Phones and driving,5,4.0913877
+6C166210EA4A,Phones and driving,4,3.8935897
+4B1EE53F33D4,Phones and driving,5,4.151684
+0EEDB45DA59A,Phones and driving,5,3.8314748
+97E8C5E4AEA9,Phones and driving,4,3.3887444
+897438742BCC,Phones and driving,4,3.266522
+F7115AFBA798,Phones and driving,2,2.2669988
+FF62E6972211,Phones and driving,4,4.443704
+7742D58270C9,Phones and driving,4,3.451418
+08F739CC6387,Phones and driving,5,3.9744887
+CD23BE505EF1,Phones and driving,3,3.2570438
+FD5C0FE5FE53,Phones and driving,5,4.0456038
+8003F62C4A0C,Phones and driving,6,3.695773
+F9470AD105B3,Phones and driving,3,2.6656232
+66EBF60BD381,Phones and driving,2,2.3243198
+FCC49A3C15F5,Phones and driving,4,3.3061962
+FA6FD7F076C6,Phones and driving,5,3.610066
+A4106D0F4F19,Phones and driving,3,2.4968743
+5222525D172C,Phones and driving,5,3.9004648
+FC63C08CEC27,Phones and driving,3,3.3147583
+7534BB13F2D4,Phones and driving,4,3.0036335
+1D62536F6FD1,Phones and driving,3,2.6845953
+AC1EFB7F6080,Phones and driving,3,2.6825287
+38EA1B4F88C8,Phones and driving,4,3.9305856
+91A358248CFC,Phones and driving,3,2.5927005
+2A2A6EF1E232,Phones and driving,3,3.3847327
+470B98E980AC,Phones and driving,2,2.034275
+9496A1B919FB,Phones and driving,5,4.270375
+83B280C99C8D,Phones and driving,4,3.9955723
+0326BEE07DE1,Phones and driving,3,3.2090397
+1EDE60604F6F,Phones and driving,4,3.1166148
+D8DC48B022F5,Phones and driving,3,2.5088406
+2132BA871F22,Phones and driving,3,3.1062286
+4A4E55ACDEC7,Phones and driving,3,3.040645
+D7946F0C2A83,Phones and driving,3,2.9948087
+34969C5FF82C,Phones and driving,5,3.37292
+A6C2B78B2EE9,Phones and driving,2,2.1003048
+3.09272E+11,Phones and driving,4,3.6573284
+A010A4C2C9D2,Phones and driving,4,3.5985606
+034A48259522,Phones and driving,5,4.202934
+E07EA4606938,Phones and driving,2,1.5778588
+05A7516C1381,Phones and driving,4,3.1551373
+49CAABCFD99D,Phones and driving,3,2.7557402
+2F11609FA14E,Phones and driving,4,3.6866236
+8F692893B62F,Phones and driving,5,3.9657857
+8801DEAF5AEB,Phones and driving,3,2.9852962
+77F3A3BCB5DD,Phones and driving,4,4.301148
+45B098D3A19B,Phones and driving,3,2.6912742
+1E3910982685,Phones and driving,4,3.1648295
+796F90F14366,Phones and driving,2,2.390194
+9FE9D9EB5111,Phones and driving,6,3.9000604
+C7DE89890089,Phones and driving,3,2.8573089
+4BDD636AAE13,Phones and driving,5,3.8201451
+54C4268BBE5A,Phones and driving,4,4.173947
+90D3FCED1322,Phones and driving,5,3.8301046
+179A2FE8AF05,Phones and driving,5,4.079152
+BE090988C5A1,Phones and driving,3,2.9226787
+C7BB1DCC0537,Phones and driving,4,3.858838
+E0D3580584ED,Phones and driving,2,2.534466
+F6FD47E8BDA2,Phones and driving,4,4.8356643
+FF945B27A8F2,Phones and driving,5,4.1307116
+E2F927952266,Phones and driving,3,2.7300305
+13C09EA02E56,Phones and driving,4,3.5198581
+E4BCA8263B5D,Phones and driving,5,4.3738976
+F3C6201B3A15,Phones and driving,5,4.2213845
+8E45DE0539F8,Phones and driving,2,2.1024103
+78668D3769A3,Phones and driving,4,3.1817365
+DF71367F508F,Phones and driving,6,4.423169
+B6E5218738F0,Phones and driving,5,3.980242
+D6A365695D33,Phones and driving,3,2.5485182
+E620DC04735F,Phones and driving,3,3.0628736
+0080BB43EC89,Phones and driving,4,3.8630223
+6973D20B45C0,Phones and driving,3,2.9746077
+72DB30BF75F2,Phones and driving,4,4.7201743
+5C3335CFC287,Phones and driving,4,3.2397928
+718EEB2328FC,Phones and driving,4,3.3348415
+E881323B8FCE,Phones and driving,3,3.3971093
+F07CD82CD503,Phones and driving,5,4.640098
+C349F414015C,Phones and driving,3,3.0935445
+944D5AE3EFF2,Phones and driving,4,3.4286366
+A2FA6823EBBA,Phones and driving,3,3.02877
+C1CB555641B6,Phones and driving,4,4.207752
+F08C76831ED8,Phones and driving,4,3.3356638
+5E1A660E4E8D,Phones and driving,4,4.3830643
+9535998EE972,Phones and driving,5,4.1272674
+A86AF111C373,Phones and driving,5,4.547951
+907793C21186,Phones and driving,3,2.5297484
+9B833E0B141D,Phones and driving,3,2.9963956
+E71135897AB1,Phones and driving,3,3.098322
+9AFD0FE015E6,Phones and driving,4,3.1423109
+3554F11FFE6E,Phones and driving,4,3.8356502
+32D94C1BA4A5,Phones and driving,5,4.529217
+185FD725317F,Phones and driving,5,3.7746265
+73BF3A92B2E6,Phones and driving,3,3.0650313
+82E9EDB64D5C,Phones and driving,3,3.3279939
+F2D460AF3FEF,Phones and driving,4,3.2838712
+E0ACC902891D,Phones and driving,5,4.255181
+4D30DAAE61A0,Phones and driving,4,3.4736104
+9DBB8B0C3367,Phones and driving,3,3.5645125
+681F17F5EAA5,Phones and driving,4,3.8171282
+638D16E51763,Phones and driving,4,3.3266544
+857F67692BC4,Phones and driving,5,4.2486806
+6FF14DD83450,Phones and driving,4,4.356842
+255D6971699A,Phones and driving,4,3.223216
+A408F119D9F2,Phones and driving,5,3.8901708
+CA5DB05415A5,Phones and driving,5,4.459905
+C2BFAA5FB1DE,Phones and driving,2,2.3363152
+2A86A7A6A06E,Phones and driving,5,4.2778106
+B0012FA44FA2,Phones and driving,2,2.3680472
+26F9B87C96A6,Phones and driving,4,3.1086369
+80DD6E906303,Phones and driving,4,3.4935198
+DBED3D0279C6,Phones and driving,4,3.3788538
+3D4E4E085B01,Phones and driving,3,3.1614017
+80373BDFB665,Phones and driving,4,4.0426126
+0161419B4ED0,Phones and driving,4,2.9407146
+518650734A2D,Phones and driving,4,3.6426206
+799837826A64,Phones and driving,4,3.4519367
+1E0E94F07481,Phones and driving,4,2.5785122
+C30B2AD4AF0A,Phones and driving,5,3.0470243
+E478A1EEF2DC,Phones and driving,4,3.238494
+51F05D3678EA,Phones and driving,5,3.8382983
+4CD7E8A7BA22,Phones and driving,4,3.4185286
+64F7C12F6811,Phones and driving,5,3.2322056
+E2EFE0909FA9,Phones and driving,4,3.4954565
+DC5BDD34E819,Phones and driving,3,3.6892374
+D65BF939A4F2,Phones and driving,4,3.698863
+17DDCC9CB9BC,Phones and driving,4,3.7136712
+B99F89ED9463,Phones and driving,4,3.0877566
+4D91F458C4E1,Phones and driving,4,3.7232816
+BEBB31733A38,Phones and driving,3,2.8310332
+2BAB4CB3573E,Phones and driving,3,2.858245
+3C7F30DAE13A,Phones and driving,4,3.209146
+0434468D3420,Phones and driving,3,2.3944035
+3E3DE4F0F2E0,Phones and driving,2,2.0839336
+7.67677E+11,Phones and driving,4,4.0409493
+547E3A853309,Phones and driving,3,2.181777
+52D29272B016,Phones and driving,3,2.614133
+24FCC5A84ED7,Phones and driving,3,2.6818259
+7D6F006C6D57,Phones and driving,3,2.4056003
+AC89F6717544,Phones and driving,3,3.379514
+E7B3A115D111,Phones and driving,3,3.4666715
+883E7FC0C6ED,Phones and driving,4,3.487965
+649C378CEFB2,Phones and driving,4,3.5426514
+F5BE9857D07A,Phones and driving,3,3.203548
+A5F84C104693,Phones and driving,4,3.6295319
+3D127AEB3768,Phones and driving,3,2.790167
+028C510861B9,Phones and driving,6,3.4646988
+65B987E219BE,Phones and driving,5,4.4214396
+C01F40E7CEE8,Phones and driving,4,3.5133376
+421084C1D7B8,Phones and driving,3,3.350732
+01AEAC17451B,Phones and driving,4,3.4760327
+068C37CEEC0E,Phones and driving,4,3.803415
+6D751D1BEB8D,Phones and driving,3,3.469014
+596EE5775C8A,Phones and driving,4,3.2607424
+A5FF36F08845,Phones and driving,4,3.6482782
+6F817602FD7E,Phones and driving,3,2.743687
+1CF95A009AE5,Phones and driving,3,3.4416888
+B3C82409B8C2,Phones and driving,4,3.2762365
+AC06F13B54DD,Phones and driving,5,4.4183393
+ED4186119E60,Phones and driving,4,4.460857
+1E68FF259297,Phones and driving,3,3.3533366
+E8AA57299B26,Phones and driving,4,3.3722756
+3F9644F1A9EF,Phones and driving,4,3.7872097
+2CBF7077CE7B,Phones and driving,5,4.6435385
+D709095146B0,Phones and driving,5,4.3286448
+9664FB49D053,Phones and driving,4,3.6728718
+504FFF4C522D,Phones and driving,3,3.0440078
+3A46013B0369,Phones and driving,4,3.8003554
+D4108B56F2DF,Phones and driving,4,2.6028874
+8D455E3C33BF,Phones and driving,4,3.5669699
+A88767C338D3,Phones and driving,2,2.5561545
+BB2E4FA20755,Phones and driving,4,3.3511624
+0CF271851342,Phones and driving,5,4.228646
+CB7C7ED5174A,Phones and driving,3,2.5679688
+C23CF8BE0937,Phones and driving,2,2.344246
+B87E8822B2D2,Phones and driving,5,4.3417163
+375BDDF4DB5C,Phones and driving,3,2.2595878
+CCE8CC81061E,Phones and driving,4,3.1630359
+D983F5494560,Phones and driving,4,3.995987
+652DC7961CBC,Phones and driving,3,2.945651
+ACF104B3208C,Phones and driving,5,4.152861
+CDF90A57A956,Phones and driving,3,2.463661
+4A0A232480CD,Phones and driving,4,3.852184
+0DB67013E898,Phones and driving,4,3.279171
+A9DA11C7B5D3,Phones and driving,2,1.9642528
+65C645F75CE0,Phones and driving,3,2.9569728
+463D29AC16C3,Phones and driving,5,4.143064
+1CF9D84E94C1,Phones and driving,3,2.8028333
+F24858D7F8F7,Phones and driving,3,2.1573575
+87CD7A144E88,Phones and driving,5,4.273758
+402770E5008C,Phones and driving,3,2.5032446
+2E04087218A8,Phones and driving,4,3.2448874
+B471DE76B9ED,Phones and driving,3,3.3610177
+AEAD5B3E70D6,Phones and driving,3,3.0929337
+B9347CDF2461,Phones and driving,4,3.8072627
+9173EBA64B3E,Phones and driving,3,2.8802583
+7DBD4EBDC0E6,Phones and driving,4,3.6837013
+47DEDC74BB2E,Phones and driving,3,2.9546778
+2EF9D75D290D,Phones and driving,3,2.8898845
+48F9170156DB,Phones and driving,5,3.9368324
+E618E0355567,Phones and driving,3,3.386714
+27A2F9EB006B,Phones and driving,4,4.0583735
+A242E84E9D94,Phones and driving,3,2.9699347
+35D9FB44EBF8,Phones and driving,4,3.6684628
+AA798BC0E56D,Phones and driving,3,3.0580218
+887ABF4584C2,Phones and driving,4,3.692975
+F559C856674E,Phones and driving,4,3.6087317
+5322B11464BB,Phones and driving,3,3.2464576
+AE22FB7A7670,Phones and driving,4,3.4278972
+7B54EF45C80B,Phones and driving,4,3.6479454
+27A1D87BEC70,Phones and driving,4,3.3284593
+8034A75C0798,Phones and driving,3,2.6366358
+A2DAADAB1433,Phones and driving,4,3.1881914
+6E154A9B7943,Phones and driving,4,4.230565
+DDBC7CC7C2A7,Phones and driving,4,3.213906
+9AFEDC4FE8CA,Phones and driving,4,3.8351898
+049A362DDFFC,Phones and driving,4,3.5190396
+BE04A735B0C5,Phones and driving,4,2.921146
+BA0B62C84ADD,Phones and driving,5,3.5390615
+4C587D63904C,Phones and driving,3,3.1105778
+72350DFDE9AD,Phones and driving,4,3.8832593
+AA47E112AF85,Phones and driving,4,4.2963686
+6D0C595AD128,Phones and driving,5,4.089001
+CA09FBCE3924,Phones and driving,3,3.540919
+6F2A2A9BAB47,Phones and driving,3,2.3500757
+39539B71D857,Phones and driving,4,3.6568234
+0F46DCC0C738,Phones and driving,3,3.5006866
+3453B0EC32D3,Phones and driving,4,3.8312771
+53B50E488C81,Phones and driving,3,3.504663
+2F159741CBBE,Phones and driving,3,3.1734312
+6D413198B41F,Phones and driving,6,4.5772476
+AA04D8A7A312,Phones and driving,4,3.4995656
+29067E722A0A,Phones and driving,3,3.0003707
+63263E72A196,Phones and driving,5,4.1761947
+8E4922C0C4DD,Phones and driving,4,3.6008556
+962D4F4880DE,Phones and driving,4,3.1167085
+20897B41AFB8,Phones and driving,6,3.475478
+1631B0142455,Phones and driving,4,3.0470586
+410754A81FB2,Phones and driving,3,3.3099928
+F634BC92DC39,Phones and driving,5,4.662941
+51C198B6E6A9,Phones and driving,4,3.6489332
+26B8039AB3E7,Phones and driving,3,2.487376
+6628A09382F8,Phones and driving,4,2.7369344
+72E2E8705FEA,Phones and driving,4,3.5905762
+E7BA64F54715,Phones and driving,3,3.0024755
+1E1949357F22,Phones and driving,4,4.751389
+0DD975051C72,Phones and driving,4,3.8671706
+43C31084455B,Phones and driving,2,2.6308837
+679515AC8FDB,Phones and driving,5,3.3618574
+AEBE65962CE3,Phones and driving,6,4.357371
+DB62AC364AB2,Phones and driving,3,2.9926589
+DF2894ABB1FA,Phones and driving,4,3.1199925
+F456A60E18DD,Phones and driving,4,4.168173
+ACB6A1D89825,Phones and driving,4,3.71877
+A1D77CA9D342,Phones and driving,4,3.3130057
+C2E56AB77371,Phones and driving,4,3.1983294
+911F68B99394,Phones and driving,5,3.6995716
+C15F7549C6D3,Phones and driving,4,3.2350333
+17C13BE317AF,Phones and driving,5,3.9690874
+B663B3EDB8F7,Phones and driving,4,4.0711503
+CA9DE6AB907D,Phones and driving,4,3.66685
+43BD3E4B9D3C,Phones and driving,3,3.3552482
+2302C286A6E7,Phones and driving,3,2.800982
+56D513B3BBD4,Phones and driving,4,3.553703
+7F60E176B532,Phones and driving,4,4.021121
+FEA516299C94,Phones and driving,3,3.588491
+FAAC3CC5476F,Phones and driving,3,2.2552314
+89F9352ACACE,Phones and driving,3,2.6031864
+6EEACF2CBF27,Phones and driving,3,2.9803154
+122C6BBF0E91,Phones and driving,3,2.5067964
+CFA4E76C506A,Phones and driving,5,4.458497
+8726E057F815,Phones and driving,3,2.6089177
+8F55A0B21609,Phones and driving,4,3.574507
+0AD7535C58C0,Phones and driving,5,4.4371357
+4E4D7800BB10,Phones and driving,3,2.5712662
+C1AD06518697,Phones and driving,4,3.9969587
+52FF8CCF70E8,Phones and driving,4,3.9995804
+3AF53238AB4F,Phones and driving,2,2.9081688
+89183CAB903F,Phones and driving,5,3.592351
+4BB2C3FB8670,Phones and driving,3,2.5928035
+67311650D333,Phones and driving,5,4.651853
+F0D1CE66273A,Phones and driving,4,3.771732
+633057F9B15F,Phones and driving,4,3.3717253
+29F5392497DA,Phones and driving,4,3.8374336
+DAC2770B37EE,Phones and driving,2,2.1217978
+F7B9D106E6DC,Phones and driving,5,3.8285885
+7B1B9534D51A,Phones and driving,4,4.335833
+B5DE2FAE1DB5,Phones and driving,4,3.5453017
+CFF21231DFEC,Phones and driving,2,2.407651
+0A7B1C9CEF07,Phones and driving,5,3.9544795
+E798ED577B8B,Phones and driving,3,3.4762754
+02BC8A1B2D2F,Phones and driving,5,3.803547
+28F610F27D8E,Phones and driving,4,3.8950262
+EB763115B6CD,Phones and driving,5,4.0210686
+8CAB591721EC,Phones and driving,3,2.6543374
+6A54F4DE3EAF,Phones and driving,5,4.2079678
+090D5AC33481,Phones and driving,4,3.7110617
+E3CC058CFB48,Phones and driving,4,4.3485045
+0B5E10281646,Phones and driving,5,4.109069
+27E057AD3D7D,Phones and driving,5,4.1495433
+BB12314FD64A,Phones and driving,4,3.5076437
+B6956F44BAEB,Phones and driving,3,3.4029408
+D716B56E016C,Phones and driving,4,4.2195888
+60E9463ACE58,Phones and driving,4,3.546838
+5B20D8C3781D,Phones and driving,5,4.7548723
+1C1D49349242,Phones and driving,4,4.6362543
+EC6294806131,Phones and driving,6,3.452888
+C731FDC59282,Phones and driving,4,4.3716125
+BF2C64DF2CC8,Phones and driving,4,3.2820146
+7685070B6629,Phones and driving,3,3.5709536
+0A82E953B3CA,Phones and driving,4,3.8210306
+F773373F9AF3,Phones and driving,3,2.511043
+7C4E2E967B41,Phones and driving,4,3.4800007
+FF145B5C5E4D,Phones and driving,4,3.6243703
+9C7CDFEB9F61,Phones and driving,5,4.4590044
+4E3E0E2DCFF7,Phones and driving,4,3.5926683
+FC90D46FBE1F,Phones and driving,5,3.8043675
+75858D97DF26,Phones and driving,5,4.597821
+F038AB4D788D,Phones and driving,3,3.020738
+3D39703BBCB4,Phones and driving,3,2.8183353
+FA5708DBC13C,Phones and driving,3,2.9982681
+8D1FBE225540,Phones and driving,6,4.658283
+A28C2C23A90A,Phones and driving,4,2.4421074
+82F91FFC49DE,Phones and driving,2,2.366787
+243C93B97E8E,Phones and driving,5,4.5544696
+0E60739F1326,Phones and driving,3,3.2800057
+6097EE3B178B,Phones and driving,3,3.2933187
+AA1F98CEB249,Phones and driving,2,2.0433855
+BD7D972ED5B5,Phones and driving,5,4.7770443
+39D9DC17D35B,Phones and driving,5,3.691817
+B50239696FDC,Phones and driving,5,4.2568493
+7C25B4378339,Phones and driving,4,3.5288515
+F0C5865AEE7C,Phones and driving,5,3.7687874
+28E132CF8098,Phones and driving,3,3.078829
+6F220B8B2495,Phones and driving,3,2.9546456
+A00F9FD64958,Phones and driving,4,3.5102751
+3384B75F87AB,Phones and driving,2,2.6836548
+2C7EDA83B0D4,Phones and driving,4,4.542678
+D55D480416B3,Phones and driving,3,3.1254237
+41CBAF83256A,Phones and driving,4,3.3155565
+FB7A0BB5DBE4,Phones and driving,3,3.2082481
+13D15CC5EB78,Phones and driving,4,3.7755384
+CA0BE26915AE,Phones and driving,3,3.1812837
+482DB8018CBA,Phones and driving,4,3.618297
+90BC4A0EDED0,Phones and driving,6,4.2908134
+2DDF8DD0BE20,Phones and driving,5,3.5653403
+BEE3471F7F15,Phones and driving,3,3.4187417
+8F625951F759,Phones and driving,4,3.363186
+7283BE179AED,Phones and driving,3,3.2344115
+DC76E46519A7,Phones and driving,3,3.0444975
+560F96E36796,Phones and driving,4,4.039468
+5CD4B139FCE1,Phones and driving,3,2.8358846
+3D8260196DC0,Phones and driving,3,2.943177
+D44639122EAF,Phones and driving,4,3.9400363
+E94074738406,Phones and driving,5,3.986709
+E0D39920E805,Phones and driving,3,2.9276674
+99851E01A1E8,Phones and driving,4,4.031685
+8E3B8CFD4256,Phones and driving,2,4.1653223
+B39F2225875C,Phones and driving,6,3.5009353
+5AC5AE4F4C4C,Phones and driving,4,3.307083
+FBD01BF7E929,Phones and driving,3,3.0661762
+9642AB15DD6E,Phones and driving,4,3.8618107
+661382015E1A,Phones and driving,3,3.119404
+67204B22ED12,Phones and driving,5,4.397725
+24F1F8A2B62C,Phones and driving,3,2.7096424
+69557F301498,Phones and driving,3,2.6458511
+E2B12EFE8841,Phones and driving,5,4.097027
+011DDBA781B0,Phones and driving,4,3.2183998
+279E6B94B3C4,Phones and driving,3,2.7447677
+1B74E2C2FF71,Phones and driving,3,3.1956377
+7D9A1FFA4CA2,Phones and driving,3,2.8190348
+8F35E89E87F2,Phones and driving,3,3.2275088
+8780E3CE2A3E,Phones and driving,5,4.1734333
+02F3A5CA96DF,Phones and driving,4,3.742656
+CB0A108B7695,Phones and driving,4,4.0797515
+0FB84B0726F5,Phones and driving,3,2.5048237
+9D88F0B0632F,Phones and driving,5,3.7305956
+5910B34E665B,Phones and driving,4,4.4224224
+BF3EE6D66E3D,Phones and driving,4,3.4998028
+246FA9FC9DA6,Phones and driving,4,3.9811344
+7F9531DB1134,Phones and driving,3,3.94392
+742EAFDA5768,Phones and driving,5,4.370209
+D60AA01C8551,Phones and driving,4,3.8669207
+9B7494278BAE,Phones and driving,3,2.4215982
+E51F446F5656,Phones and driving,5,4.382821
+30B44E108321,Phones and driving,3,3.464094
+9F6350E94FE1,Phones and driving,4,3.5845387
+9EC1E9F7FC19,Phones and driving,5,4.0055485
+E19A2C561DCB,Phones and driving,4,3.8619971
+23A40EB1CD9A,Phones and driving,3,2.8950617
+373D8DEBA430,Phones and driving,3,4.173256
+DBB077A0818A,Phones and driving,3,3.1418624
+EAE4C1EE9FB9,Phones and driving,3,2.7197328
+CD7714C1464D,Phones and driving,3,2.3067012
+2F4636CAB316,Phones and driving,5,4.142799
+DBD87F1C44C6,Phones and driving,4,3.4611285
+39153E69B5CA,Phones and driving,5,3.989987
+4A8BAD234BC9,Phones and driving,3,2.6001914
+0FC7677580A4,Phones and driving,4,3.6924033
+878BE2C1F6FB,Phones and driving,2,2.434991
+7D391E32A173,Phones and driving,3,3.6128082
+B31E67E692E4,Phones and driving,4,3.279931
+EEADACB875D7,Phones and driving,4,3.5326302
+BA991FE296BD,Phones and driving,4,3.5406425
+7D08A1D7086A,Phones and driving,5,4.4469495
+5462C4C35539,Phones and driving,3,2.936213
+4B96AA0C1382,Phones and driving,3,2.5263155
+6C633E9AAFC3,Phones and driving,3,3.1552835
+E292C956B6B7,Phones and driving,3,3.4658718
+9A1DC81E4FB5,Exploring Venus,2,1.7891798
+206E20C8011B,Exploring Venus,3,1.9859569
+82B0477EF671,Exploring Venus,3,2.86762
+CF5B07AFF66D,Exploring Venus,2,1.791695
+85A320C7B916,Exploring Venus,2,1.8628438
+3F949C10F639,Exploring Venus,4,3.5439951
+D0DAA0A3A4EA,Exploring Venus,1,2.4610999
+C8FAF305F7C6,Exploring Venus,2,1.6239971
+0A6E7B9813A4,Exploring Venus,4,4.3816395
+DE594F7D0201,Exploring Venus,3,2.0452673
+AB34D8C23C7F,Exploring Venus,3,3.4405692
+A25EE918057D,Exploring Venus,1,1.6863387
+A00DAFA2E4E8,Exploring Venus,2,2.7275004
+9CA856DBE529,Exploring Venus,4,4.3947635
+7FCC9F27C202,Exploring Venus,3,2.9229245
+46D1670E76AB,Exploring Venus,2,2.1542768
+A3AD25786D36,Exploring Venus,2,2.5463443
+514ADDA113FD,Exploring Venus,1,1.9659338
+10B28752BA07,Exploring Venus,4,4.014805
+20A9AB3F88CD,Exploring Venus,2,1.7713703
+E609C36EC225,Exploring Venus,2,3.0952153
+9B7E20983EE6,Exploring Venus,3,3.0580983
+6E818F7FC8E5,Exploring Venus,2,2.166888
+D4CC70CA874A,Exploring Venus,2,1.6760514
+688E61008A5D,Exploring Venus,3,2.4424953
+9D42FF4BDA82,Exploring Venus,1,2.4600363
+440790E93DC0,Exploring Venus,2,1.6128966
+DAA0F90A5C8F,Exploring Venus,1,1.2388754
+3F94E51E4226,Exploring Venus,3,3.8174653
+072F9AEEC965,Exploring Venus,2,2.819478
+20F9EE3FEC1F,Exploring Venus,5,4.574105
+DF208332E781,Exploring Venus,3,3.4000056
+5080B8C0330C,Exploring Venus,4,3.7402036
+B5D9F34D2CAC,Exploring Venus,4,3.8905642
+31B358884D0B,Exploring Venus,1,1.9838903
+B437EB073109,Exploring Venus,2,1.8391492
+327077093C68,Exploring Venus,2,2.1783814
+98B33A9F1D9C,Exploring Venus,4,3.0319276
+D377F569FE8D,Exploring Venus,3,3.1677315
+A66F364491FF,Exploring Venus,4,4.3034472
+15FCF05A7216,Exploring Venus,3,2.030642
+11823089B61E,Exploring Venus,2,1.7178376
+F3644832645E,Exploring Venus,2,1.3315923
+E6B00E088C29,Exploring Venus,2,2.3107646
+291AAEA628E1,Exploring Venus,2,2.994196
+2D9010823094,Exploring Venus,4,3.1052206
+28B41BD59C3D,Exploring Venus,2,2.667762
+F2739E865E43,Exploring Venus,4,4.3861074
+877F6174E222,Exploring Venus,1,2.1817195
+316F3A2E2E5F,Exploring Venus,5,4.524319
+9D00D095FDE7,Exploring Venus,4,2.9673905
+F2AE26666823,Exploring Venus,3,2.5085905
+A8333395E897,Exploring Venus,4,4.8181334
+5E57B80BFC66,Exploring Venus,2,2.7773113
+1E4261B396CD,Exploring Venus,2,1.9703293
+1B0B7D83419C,Exploring Venus,2,2.015427
+A93C6DA5B026,Exploring Venus,3,4.7002783
+619224AA3A9A,Exploring Venus,2,1.9595371
+B9DA369E6C5A,Exploring Venus,3,3.0999434
+60B21E600112,Exploring Venus,3,3.025853
+EF17CE533FCB,Exploring Venus,4,4.72163
+75215659EBB3,Exploring Venus,2,2.3247929
+09EE9A3D3248,Exploring Venus,2,2.758247
+C08ABCCFBF4D,Exploring Venus,2,1.9257969
+144FB09B0949,Exploring Venus,2,2.2525096
+4397809A2D94,Exploring Venus,4,4.6263585
+7B33F5CB5EE1,Exploring Venus,3,3.1980317
+35041DB0D9A8,Exploring Venus,3,1.842784
+7AD5A8A0B658,Exploring Venus,2,2.4773173
+FA15A1E3BF2C,Exploring Venus,1,1.4004483
+25AB1A453D24,Exploring Venus,3,3.140142
+BF9875A149DE,Exploring Venus,4,3.0324407
+72D646FEEBCD,Exploring Venus,2,2.0273278
+B0070361406D,Exploring Venus,4,2.9177935
+38973557F499,Exploring Venus,3,2.4441667
+0DC3BDC76434,Exploring Venus,1,2.0589352
+C0767A86EFA6,Exploring Venus,2,2.8564165
+2327F7A3128C,Exploring Venus,2,2.1153457
+30E611671A72,Exploring Venus,4,3.2901797
+20E41EFD4FB8,Exploring Venus,3,2.833231
+96EB2D421BA2,Exploring Venus,2,2.258781
+F760756904D5,Exploring Venus,5,4.1199884
+52A9658B9B58,Exploring Venus,3,3.6498542
+8555ED31A266,Exploring Venus,3,3.3224003
+86672578BC62,Exploring Venus,4,4.2397413
+2C2C377C45D0,Exploring Venus,3,2.6442986
+A7431EE1E25B,Exploring Venus,5,4.8834
+54F17F5A8C3C,Exploring Venus,2,2.4763699
+713EA4487525,Exploring Venus,3,3.1047416
+850D532F6EE0,Exploring Venus,4,3.4395728
+5B9FE6CD8325,Exploring Venus,3,2.2962816
+B79ABAFC71D1,Exploring Venus,2,1.8265913
+2E4A8624CB67,Exploring Venus,2,1.9946234
+8D4DEA77D545,Exploring Venus,2,2.753129
+CAE63BBF4546,Exploring Venus,1,2.6590662
+899E6252BD6F,Exploring Venus,1,2.6102958
+DB0E754610DB,Exploring Venus,3,2.626146
+0B81C3067FF2,Exploring Venus,2,2.0773094
+6A0DFADAB711,Exploring Venus,5,4.874878
+929A9B862AC5,Exploring Venus,4,3.9899678
+CC6CFE6D8CA8,Exploring Venus,5,4.449815
+F3E151A8D172,Exploring Venus,5,4.3465486
+BDE4475D7290,Exploring Venus,4,3.4910278
+02A3B1840EF9,Exploring Venus,2,2.0632534
+25A947E0EDC5,Exploring Venus,2,2.1925836
+50122C17BAD4,Exploring Venus,1,3.6105099
+A3A08FDF9D3C,Exploring Venus,5,3.4186757
+4D04E578034E,Exploring Venus,3,2.0685833
+B6695545FC89,Exploring Venus,2,1.6881702
+9BB4DF66A9C8,Exploring Venus,5,4.2056994
+992D3497DC92,Exploring Venus,3,2.9142537
+6FA24C314388,Exploring Venus,2,2.7803495
+C295FC9B8627,Exploring Venus,1,1.5254921
+32A121824D02,Exploring Venus,2,3.2212803
+BBC740F1DC57,Exploring Venus,3,3.393408
+2E161B99DEE3,Exploring Venus,4,4.37616
+6C3B81B109A8,Exploring Venus,3,4.5403194
+AF965868B4C9,Exploring Venus,5,4.284896
+72AC5F226827,Exploring Venus,4,3.9343414
+7699AA6DF309,Exploring Venus,2,3.3236701
+DEA664963CD1,Exploring Venus,3,2.7018824
+51634BBDF223,Exploring Venus,2,2.6511593
+29C8FE930E22,Exploring Venus,4,2.9908855
+CF8ABC3DE382,Exploring Venus,2,2.15857
+37D7B6975F21,Exploring Venus,2,2.204697
+7B31AAAF7A63,Exploring Venus,3,2.5252151
+3B10FD21BF95,Exploring Venus,3,3.5197415
+FB6A513EBFC6,Exploring Venus,6,4.515836
+DFD1805B8F93,Exploring Venus,1,1.8542451
+02F01A6790C1,Exploring Venus,5,4.5144987
+85E38E898579,Exploring Venus,1,1.966278
+AE844BA96314,Exploring Venus,4,3.0570476
+1A4F3014C3B4,Exploring Venus,4,3.2456682
+59F2BDA00C0B,Exploring Venus,4,3.4695427
+FF35257B6394,Exploring Venus,2,2.794476
+0B87B0B3278C,Exploring Venus,2,1.880768
+F0117C347C4A,Exploring Venus,3,3.551795
+634A2AD49A62,Exploring Venus,3,3.0761492
+E0B7F64C81B6,Exploring Venus,3,3.1685975
+71B6B3BAAD43,Exploring Venus,3,2.5028706
+9C6C90C996C5,Exploring Venus,6,4.688321
+8D899A825878,Exploring Venus,3,1.9135472
+68D87C1576F3,Exploring Venus,3,3.8459194
+2C6E6657FBFA,Exploring Venus,2,1.9414986
+7CB4CBF02B22,Exploring Venus,4,3.5234122
+63A014130F9E,Exploring Venus,4,3.441732
+A4FB165016A2,Exploring Venus,3,2.9844773
+2.54886E+11,Exploring Venus,4,3.3146293
+FD998A2E69A5,Exploring Venus,4,4.743447
+38F668E609B3,Exploring Venus,4,2.9298878
+74324AD36BD0,Exploring Venus,3,3.1756282
+FFFF80B8CC2F,Exploring Venus,1,1.5436072
+7CFFD870145F,Exploring Venus,3,3.1353822
+6B215D84586D,Exploring Venus,2,1.6431905
+9F83C5864EB0,Exploring Venus,1,1.8272811
+D9EF753929F4,Exploring Venus,5,4.7203035
+86D1ED054ECA,Exploring Venus,3,2.4641874
+28797216EAA7,Exploring Venus,2,2.21441
+102F13317092,Exploring Venus,4,2.88307
+15E106AF20A7,Exploring Venus,1,2.4968522
+5E0DEE67C111,Exploring Venus,4,4.5599647
+672B0070EEE9,Exploring Venus,2,1.7975036
+61AD9851B39D,Exploring Venus,3,3.104548
+FEBFD34B8021,Exploring Venus,5,3.5033607
+65D6566825FE,Exploring Venus,3,3.0768156
+DF4E1B5910B6,Exploring Venus,1,2.425413
+1E21065D4CDF,Exploring Venus,3,2.0305629
+FB3850CF775C,Exploring Venus,4,3.9196267
+A38F35A9F711,Exploring Venus,6,4.1638513
+4E889102AE54,Exploring Venus,4,3.009089
+2AA857755DA3,Exploring Venus,1,1.6826627
+B70499950AB4,Exploring Venus,3,3.1721613
+48E13D1AE9B3,Exploring Venus,3,4.4803343
+F7666DF775EA,Exploring Venus,4,4.2277236
+D67BA770AB5C,Exploring Venus,2,1.8615005
+C237DE7E022D,Exploring Venus,2,2.1673489
+A07A05AD9104,Exploring Venus,3,2.279694
+C6CC52B30602,Exploring Venus,2,1.8547047
+B064654D4BB8,Exploring Venus,4,3.6407304
+53566DEC3EBD,Exploring Venus,3,3.2372568
+23982EC8FF86,Exploring Venus,1,1.8390448
+06FA7149EBB4,Exploring Venus,4,2.7864828
+5322AB643B6E,Exploring Venus,3,3.1966894
+B6D6889E36A1,Exploring Venus,3,2.9139552
+3799E21B6EC3,Exploring Venus,2,1.8820106
+7CA6877B28A9,Exploring Venus,2,2.2474806
+C8FCE2997372,Exploring Venus,2,2.177402
+ABCAF2A8A893,Exploring Venus,1,2.1593559
+916E7E75FC4A,Exploring Venus,2,3.1596193
+6CAE50193714,Exploring Venus,4,2.9952042
+B17BA16FC145,Exploring Venus,4,4.1484575
+EC9EFB9993D4,Exploring Venus,3,3.063698
+77594F8A0518,Exploring Venus,4,3.3453403
+75F4CDC7BB69,Exploring Venus,2,3.1943433
+D9CE9FD5A247,Exploring Venus,5,4.4683905
+BBF34C059226,Exploring Venus,2,1.520044
+F5EFE72B5E63,Exploring Venus,2,2.133881
+C55E6B929C19,Exploring Venus,4,4.142069
+B64326635AB6,Exploring Venus,1,2.3823633
+EE620353C3D2,Exploring Venus,5,4.15702
+61ECCAC44988,Exploring Venus,2,2.0600019
+035829B3FE6C,Exploring Venus,4,3.2264917
+FE753233249B,Exploring Venus,2,1.8261793
+7DD87FC16FF7,Exploring Venus,3,3.0286403
+6DBF611124E6,Exploring Venus,5,4.000453
+ED67945AC887,Exploring Venus,2,2.4753098
+C4C6482B9C24,Exploring Venus,1,2.2023196
+5310CCBD5B81,Exploring Venus,1,2.4746094
+0D34A4F5331B,Exploring Venus,2,1.4254866
+D933F289955E,Exploring Venus,2,2.0995574
+1911B040B77B,Exploring Venus,5,3.747454
+596BD7B2FE5F,Exploring Venus,2,1.96534
+11B9AC1814C8,Exploring Venus,4,4.427477
+C978BF282141,Exploring Venus,2,1.75291
+4EEB3CAA6F48,Exploring Venus,1,1.4446446
+8A658A988B96,Exploring Venus,2,1.9537332
+D2FB5374A7A2,Exploring Venus,1,1.7868705
+F47AF2174D7B,Exploring Venus,2,2.842384
+D9CDAB6D5F18,Exploring Venus,2,1.8364389
+4D2C67616599,Exploring Venus,3,2.906149
+700BD7047E86,Exploring Venus,1,3.22706
+0B1B547521F1,Exploring Venus,5,4.5472083
+9B82BFEC0E16,Exploring Venus,2,2.427506
+FD8A2F2EBCFA,Exploring Venus,5,4.0158257
+F113E3F0B0BA,Exploring Venus,3,2.9288142
+91BE850DDA60,Exploring Venus,2,2.4941106
+A394F82B98D2,Exploring Venus,2,2.1667695
+279E53FA45F6,Exploring Venus,5,4.321377
+97C622EBBAB9,Exploring Venus,3,2.8933125
+4ACC669C808C,Exploring Venus,2,2.026912
+A1C9E0841EC2,Exploring Venus,3,2.5942407
+D0A54C1D411F,Exploring Venus,3,3.0684478
+BC100C3DCE76,Exploring Venus,3,2.9474442
+0ED28D8A5EC4,Exploring Venus,2,2.3088179
+8CA92C6CCD4A,Exploring Venus,4,3.5701184
+0CB40DD64679,Exploring Venus,4,3.9953842
+3E7CF0FBAF5C,Exploring Venus,2,2.032415
+161DEDCDD17D,Exploring Venus,3,3.6284933
+81D2AB7CB91D,Exploring Venus,4,3.4907799
+7811131302BA,Exploring Venus,3,2.4119728
+6BB9C4510638,Exploring Venus,3,2.9044514
+2CB9576B732B,Exploring Venus,3,2.7061832
+CD4B9F6B311B,Exploring Venus,2,2.3245883
+3FC1377C323B,Exploring Venus,1,2.3051653
+931812D01B9D,Exploring Venus,4,3.5887544
+E2F92BCD20E5,Exploring Venus,3,3.0771315
+66CE6C9D0594,Exploring Venus,3,2.4013975
+DABA4EFB69F8,Exploring Venus,4,4.1785145
+CBBDC9BB3F04,Exploring Venus,3,2.908167
+2DC33D804E4A,Exploring Venus,2,4.0413537
+C0B83D85BAFD,Exploring Venus,1,1.6243249
+CB9BC230ABC5,Exploring Venus,3,2.4969623
+2A665076893F,Exploring Venus,2,2.8015664
+D9A50E9D3E5A,Exploring Venus,2,1.7758683
+A2DCB2389283,Exploring Venus,4,3.655696
+87A6EF3113C6,Exploring Venus,3,2.98609
+9F41CA8538FC,Exploring Venus,2,1.5899503
+E313EE03F35F,Exploring Venus,2,2.2727213
+FB8C67F0AC92,Exploring Venus,2,2.6994205
+D3D26D91D279,Exploring Venus,3,2.7590067
+4BC807C50185,Exploring Venus,3,2.7624624
+0C4BA06E1386,Exploring Venus,5,4.7122884
+90F40592D04C,Exploring Venus,1,1.8881687
+C4F0E1CA18F0,Exploring Venus,2,2.2789528
+04CD9AA9ECC5,Exploring Venus,2,2.1048982
+8B4C7A89C1B3,Exploring Venus,3,2.8436007
+6E54DEB8CFA8,Exploring Venus,6,4.6315775
+AB199403D486,Exploring Venus,2,1.9740493
+DDDB09DD580A,Exploring Venus,2,2.0168972
+55B4B2BFF231,Exploring Venus,2,1.7179419
+40EB2F6B5E75,Exploring Venus,4,3.6115472
+4147DA384973,Exploring Venus,3,2.8187652
+3F612C6BD191,Exploring Venus,3,2.6815808
+18348CF6A3F7,Exploring Venus,2,2.7167325
+5656301109BE,Exploring Venus,3,3.0037434
+B8757E80EB9D,Exploring Venus,3,2.5890996
+288312CEAF6E,Exploring Venus,4,3.181226
+65C1010EFD70,Exploring Venus,3,2.4485443
+F106A7FB6C5E,Exploring Venus,4,4.5396357
+91203FF47D56,Exploring Venus,4,3.8513968
+85D92A07E321,Exploring Venus,3,2.1843276
+058E59F921DB,Exploring Venus,2,2.0079932
+D616041A14FF,Exploring Venus,2,1.6878628
+C71F197DD70A,Exploring Venus,2,3.6194546
+7CF45AD6A333,Exploring Venus,2,1.9516244
+0EBD16DD8BBD,Exploring Venus,3,3.0640278
+7BE3B580C5DB,Exploring Venus,6,4.9970455
+9DE0959F746D,Exploring Venus,1,1.7022241
+BBE1713D653B,Exploring Venus,1,2.3562217
+DABEF78A3A24,Exploring Venus,5,4.7294784
+5D724F93F765,Exploring Venus,5,4.583756
+CD60AD20D71B,Exploring Venus,4,3.0091898
+35C0AB9FA522,Exploring Venus,5,3.8075979
+6B21827C058E,Exploring Venus,4,3.8947902
+F7F9EB5D0F2D,Exploring Venus,2,2.905031
+9A238182002F,Exploring Venus,3,2.6519866
+2F5986C99FA9,Exploring Venus,3,2.9196873
+F4A576AD01D8,Exploring Venus,2,3.066393
+7E2EF53A56BC,Exploring Venus,5,5.0202055
+B8D9250543E0,Exploring Venus,3,1.9323034
+BBDD46456082,Exploring Venus,1,1.4499048
+EC1DD5C739B9,Exploring Venus,1,1.8019879
+B8B5B46DA523,Exploring Venus,3,2.3608098
+7BC12E549AF3,Exploring Venus,3,2.6115232
+FB1553163CF5,Exploring Venus,2,2.3970366
+5F67460F0E7F,Exploring Venus,4,4.109748
+C5B3EC7CBE65,Exploring Venus,2,2.439788
+567D7BBCEF48,Exploring Venus,1,1.5914202
+9A3C545E2DB4,Exploring Venus,3,3.0324295
+76C3430373A4,Exploring Venus,1,1.4897587
+5B9A44B2CF80,Exploring Venus,1,3.1916046
+E91C501B7AFA,Exploring Venus,2,2.661818
+07BA21CDD703,Exploring Venus,3,2.1815867
+13D9D5B7BD53,Exploring Venus,3,2.5601816
+CA169FEB53F5,Exploring Venus,5,4.607433
+3AFCB4C6285D,Exploring Venus,2,2.3018537
+6A97E65BBE95,Exploring Venus,1,2.5394986
+43121098266D,Exploring Venus,3,3.8605895
+AFD9DAA96F07,Exploring Venus,3,3.2150936
+2B09B90BECB2,Exploring Venus,2,2.1058273
+B28CE3CD571D,Exploring Venus,4,3.5428278
+39CAEB5135DB,Exploring Venus,3,2.5791075
+0B89E2CD19A2,Exploring Venus,3,2.054062
+77F943B02A60,Exploring Venus,2,1.3507307
+B6B7196E454E,Exploring Venus,2,2.9939342
+3BD4064486ED,Exploring Venus,2,1.7857386
+318CF7D2CA80,Exploring Venus,2,2.8173747
+7DA90CFB37DA,Exploring Venus,4,3.680243
+0F23D0A1E0F0,Exploring Venus,2,2.1780643
+8A399CF2C20F,Exploring Venus,5,4.76052
+F34BB022A303,Exploring Venus,3,2.5798776
+FB7DB9D91933,Exploring Venus,2,2.4202354
+93B77B484B96,Exploring Venus,2,1.8894125
+FE129177A067,Exploring Venus,4,4.477163
+E9A2061A9A1D,Exploring Venus,3,2.838826
+A79459F23842,Exploring Venus,2,1.8129812
+AD4CDEA8D87E,Exploring Venus,2,2.57313
+65438F49477E,Exploring Venus,3,2.6062813
+F8698985480C,Exploring Venus,4,3.007015
+8508022D5E38,Exploring Venus,2,2.4058
+527EB3C89F2F,Exploring Venus,2,1.5311879
+94D6558956ED,Exploring Venus,3,2.283708
+BA908A399CEB,Exploring Venus,4,4.475007
+1073917E4351,Exploring Venus,3,3.5610797
+D976819A8E94,Exploring Venus,3,2.8518639
+D4CAF981DE04,Exploring Venus,2,3.399229
+C6E43B28660D,Exploring Venus,4,3.5294533
+4CB458757785,Exploring Venus,2,1.7730092
+43F38F3AAF7A,Exploring Venus,3,3.037326
+D12165A1A427,Exploring Venus,2,1.6353261
+EC3DD758D9F0,Exploring Venus,1,3.9626122
+0C71097D3AE1,Exploring Venus,4,4.299574
+3BFD98581812,Exploring Venus,2,2.0730257
+50CEB6EBB8D5,Exploring Venus,4,3.5268345
+A3BFEB7818C7,Exploring Venus,4,3.2761652
+926ED90DDC14,Exploring Venus,3,2.8442533
+023CEE52C08C,Exploring Venus,2,3.4880424
+A831BFD2DCBE,Exploring Venus,1,1.3867116
+78283BDAF59E,Exploring Venus,3,2.6913116
+BFF07046CF7A,Exploring Venus,2,2.238079
+DA9EF8259FCC,Exploring Venus,2,2.7051687
+CFAFADA9A2C3,Exploring Venus,3,2.277656
+8F0E38200BF5,Exploring Venus,4,3.3474581
+1289C8AF32C4,Exploring Venus,2,3.2431607
+DC4E11A259D8,Exploring Venus,3,3.7094524
+D16D974BDF01,Exploring Venus,4,4.5349855
+14C7FF5158AD,Exploring Venus,3,2.3704786
+4CDA5FCEDDB1,Exploring Venus,4,4.768356
+9F5CE92025D3,Exploring Venus,2,1.9774748
+9CCA38CB452F,Exploring Venus,2,2.7495217
+D85690C1836A,Exploring Venus,1,2.5444348
+60AD52222CF7,Exploring Venus,4,3.844799
+924DCA9621EF,Exploring Venus,3,2.8757844
+5528B818FBDB,Exploring Venus,3,3.1878347
+9FBF8FD4AC42,Exploring Venus,3,2.2412846
+3AA63F8F7D47,Exploring Venus,3,2.0455937
+3A470BB86BFE,Exploring Venus,4,3.5959656
+F29B97D1EC0D,Exploring Venus,4,3.8222923
+360DAF43CFF9,Exploring Venus,3,4.3699927
+5145FF65E5BE,Exploring Venus,3,2.747132
+3C0B0AE82FE1,Exploring Venus,3,3.0814447
+F3F1E1024761,Exploring Venus,3,3.4463203
+2971AA64D618,Exploring Venus,4,4.227422
+74FFF7DC9E4B,Exploring Venus,5,4.0212965
+A247FCC8D696,Exploring Venus,2,2.407455
+48984D541995,Exploring Venus,5,4.593092
+9AED08D70C4C,Exploring Venus,4,2.4610124
+0C897BA8D8C1,Exploring Venus,3,2.2936983
+9FC90B9C6420,Exploring Venus,2,1.7542717
+8F90DA8188D9,Exploring Venus,4,3.3110204
+B24EE1A93A0B,Exploring Venus,2,2.9146218
+51C2E40EE994,Exploring Venus,4,3.4464102
+23C653E16CC8,Exploring Venus,5,4.8337717
+E24A45BC5DE9,Exploring Venus,1,1.5301772
+8FF749312D49,Exploring Venus,1,1.9433637
+9E1B8D4EA6B0,Exploring Venus,1,2.5362926
+413FE0669882,Exploring Venus,1,1.3544891
+AD2BF00F22DC,Exploring Venus,4,3.04991
+4164C4264ABA,Exploring Venus,2,1.5882541
+F0740AF01F22,Exploring Venus,4,4.345526
+6DAE6E1E7492,Exploring Venus,1,1.8273026
+7BA86A61E948,Exploring Venus,3,3.8999412
+C68C60B718D4,Exploring Venus,4,3.2115698
+B92B378E1264,Exploring Venus,3,3.1318808
+C22DE6DEF6B5,Exploring Venus,5,4.4494143
+446C81F7D0B7,Exploring Venus,1,1.9675373
+067A034D38A9,Exploring Venus,2,2.7829041
+857459F8DD8D,Exploring Venus,2,2.5863388
+229D813111B2,Exploring Venus,3,2.688331
+982F506ACBC6,Exploring Venus,3,2.985425
+7C76BEC3CBE5,Exploring Venus,3,3.0578828
+04C617A26D38,Exploring Venus,4,4.146693
+5AEA8070C6B1,Exploring Venus,3,2.471779
+396DC89B7485,Exploring Venus,4,3.3623676
+65552A741D2A,Exploring Venus,2,2.3295155
+3BBD17BCB443,Exploring Venus,1,2.8977602
+C3064DA962E5,Exploring Venus,3,3.0087147
+ACD1EA23FC77,Exploring Venus,3,4.231632
+6100B2E44919,Exploring Venus,1,1.3915772
+F36E4C217F66,Exploring Venus,1,1.7578892
+B7625BE2F0E5,Exploring Venus,4,4.19918
+07513FA6981C,Exploring Venus,4,4.5208015
+FBA0A3C464EB,Exploring Venus,2,2.178793
+D964CE5F6125,Exploring Venus,3,2.6711023
+3D84D6011B1E,Exploring Venus,5,4.6060343
+3F0C266099A0,Exploring Venus,2,2.7399788
+F374C9D27402,Exploring Venus,4,4.2123394
+3DC83E501E90,Exploring Venus,4,2.935911
+8C438E75385D,Exploring Venus,1,1.8540863
+84A0BBD13652,Exploring Venus,5,4.374321
+25BB216B0293,Exploring Venus,3,2.6297097
+1BD82BE8C639,Exploring Venus,3,1.7504325
+1D6188632F9B,Exploring Venus,3,1.9054036
+E84C23AA6CF1,Exploring Venus,3,4.3134212
+CF3EA3041657,Exploring Venus,4,3.1723855
+9EBCE98A9D55,Exploring Venus,4,4.5269637
+5353165D1A68,Exploring Venus,1,2.8337333
+41CE5718C5EE,Exploring Venus,2,2.844014
+9AEE597CBE7E,Exploring Venus,4,3.6864989
+2B3601A69135,Exploring Venus,2,2.159379
+5C79BD93A776,Exploring Venus,3,2.5946643
+51783D3C9884,Exploring Venus,2,2.3751926
+015EFD1810D4,Exploring Venus,3,3.5304623
+E8E05CC3AF1C,Exploring Venus,3,2.9932792
+4D05FF3E63BE,Exploring Venus,2,2.606634
+C1F74C98535E,Exploring Venus,2,2.599948
+9AA193ECC201,Exploring Venus,1,1.3561037
+2D19BA5A2CCB,Exploring Venus,4,3.8000388
+54C2B6E93C2F,Exploring Venus,4,4.215346
+1FD98DABF889,Exploring Venus,1,1.4186497
+47316E5FA54F,Exploring Venus,3,3.5697994
+2414D2AF4D56,Exploring Venus,2,2.4091282
+66ABB3042298,Exploring Venus,6,4.361746
+392F93BC6499,Exploring Venus,2,2.9100037
+F2D89425BF9C,Exploring Venus,1,1.1756127
+A379CEFDC005,Exploring Venus,2,2.193571
+BA71F335957F,Exploring Venus,1,2.170255
+73C7725F3196,Exploring Venus,2,2.2331195
+24AD94A6AB3E,Exploring Venus,1,1.97812
+1C8340F2AEE0,Exploring Venus,3,2.2823606
+D0859D4FA7A8,Exploring Venus,3,3.3632402
+EA9FCAE3C575,Exploring Venus,3,2.6801667
+0557D6B9B3E5,Exploring Venus,4,3.7542453
+BC22AA8852AD,Exploring Venus,2,3.188675
+E0BC2294DD8B,Exploring Venus,2,3.2222085
+A3041B0D7D5E,Exploring Venus,2,2.3101125
+22FBB7ED7597,Exploring Venus,4,3.4242406
+347400AF7204,Exploring Venus,5,4.334992
+1CA42E3EA730,Exploring Venus,3,2.848865
+9B94E6359412,Exploring Venus,6,4.6013007
+B4FD96336393,Exploring Venus,2,1.7265519
+5DA2966ED375,Exploring Venus,5,3.8817337
+2AF0D4565FBC,Exploring Venus,2,1.6319381
+01457B62F341,Exploring Venus,3,2.9460614
+1B976DF43007,Exploring Venus,2,2.2783785
+44D73D95E310,Exploring Venus,1,1.5747279
+035D5455503C,Exploring Venus,2,1.9625993
+E3FF6BE3235A,Exploring Venus,4,4.780859
+F63F47E95B90,Exploring Venus,3,2.2619472
+F73047E4DC36,Exploring Venus,2,2.1004272
+44B560256490,Exploring Venus,2,2.2729158
+9FB06FEFCDAE,Exploring Venus,3,2.733569
+45EBD1AF6D37,Exploring Venus,1,2.6063063
+8A67174001FF,Exploring Venus,4,2.8526065
+1D917FDFADF7,Exploring Venus,2,2.3967686
+BB02D525CE05,Exploring Venus,2,1.9520462
+8B19F3C51A0E,Exploring Venus,2,2.8972483
+E22EDA0278ED,Exploring Venus,3,2.40057
+29710DAB0A1A,Exploring Venus,4,3.0583835
+AF66DEECF5A6,Exploring Venus,3,3.1089764
+BCE83D08D2D5,Exploring Venus,4,4.320129
+FD011A2C9C3B,Exploring Venus,5,4.2138033
+6B34AE0F8DBF,Exploring Venus,3,3.6074243
+50ABF43C3323,Exploring Venus,5,4.0279036
+C4C3A58C5939,Exploring Venus,1,1.7246921
+BCEBA1D60DFD,Exploring Venus,2,1.8015361
+DE34D8230B69,Exploring Venus,3,2.4266987
+B0EA4F7B076C,Exploring Venus,2,2.2533588
+E8E27BDC2EC0,Exploring Venus,4,4.517007
+E5888923A739,Exploring Venus,4,3.7691145
+907F017A332D,Exploring Venus,3,2.1079803
+B0E846E42C45,Exploring Venus,3,2.933362
+8FF3200566C0,Exploring Venus,3,3.1370823
+2EB66414474A,Exploring Venus,2,2.741374
+01A4CE59DEBA,Exploring Venus,3,2.9249215
+45BE83DEE3ED,Exploring Venus,5,4.2276273
+95A558C8882D,Exploring Venus,4,3.242059
+9A554EAE3123,Exploring Venus,2,2.2435324
+82BC11EA5744,Exploring Venus,2,2.3119993
+5A9D11C85F00,Exploring Venus,3,2.030661
+2D13EF90C1FA,Exploring Venus,1,2.652478
+4EBE610AF54A,Exploring Venus,3,2.3754005
+F75BD45197E3,Exploring Venus,3,3.1188014
+3BDE1763ECDA,Exploring Venus,4,4.25494
+1E235AB03C8A,Exploring Venus,5,4.349109
+7E7B3B164338,Exploring Venus,4,5.0311327
+6EA56718315A,Exploring Venus,2,2.1344006
+B12531DE8E75,Exploring Venus,3,2.8553584
+468D150FEC7E,Exploring Venus,4,3.7720368
+65AE2F1BF718,Exploring Venus,6,4.837417
+99D8B323FBB5,Exploring Venus,2,2.4483004
+6DDE331F1DC8,Exploring Venus,5,4.0951443
+A22DFE5E7337,Exploring Venus,3,1.9504633
+C1B1FC1F48AB,Exploring Venus,2,1.4041016
+6E6A803B1677,Exploring Venus,3,2.668046
+FB6C139752AA,Exploring Venus,2,3.4356415
+7967D8C1DC56,Exploring Venus,1,2.653967
+D703C053AEC6,Exploring Venus,4,4.175577
+255F29455E8B,Exploring Venus,2,2.5559707
+151F9011BF04,Exploring Venus,5,4.7777696
+4857AEE59902,Exploring Venus,2,2.1132824
+AA23423F78A8,Exploring Venus,3,2.8235512
+DD0CD2B6F7CB,Exploring Venus,3,3.3368888
+922293101A74,Exploring Venus,3,2.8392096
+F7C458C740C3,Exploring Venus,4,3.1435025
+1B241587A2A6,Exploring Venus,2,2.0425918
+822BF1CDB448,Exploring Venus,3,2.346293
+D51E0C17F831,Exploring Venus,2,1.8696615
+87B3D8A593F3,Exploring Venus,4,2.9354448
+6ED825F9F077,Exploring Venus,3,2.6309562
+3B39F96552F6,Exploring Venus,4,3.5280855
+40734824C227,Exploring Venus,4,3.100526
+22715C8105CB,Exploring Venus,2,1.7938995
+A0ECCACB0C5A,Exploring Venus,2,2.0189328
+7500A3088217,Exploring Venus,3,3.510104
+352777B2AE3D,Exploring Venus,2,1.8466551
+7701DAAC3EDE,Exploring Venus,2,2.567988
+FD1C07651D9A,Exploring Venus,2,2.262854
+1542F0A93AA8,Exploring Venus,5,3.4028065
+38EB926DE7F0,Exploring Venus,3,2.561232
+1B61ACF51694,Exploring Venus,4,3.4259763
+0EBFB60A0CE6,Exploring Venus,4,3.4310036
+9D7B6188017C,Exploring Venus,4,3.3490083
+E6FA8C74E0A2,Exploring Venus,1,3.0684261
+3D9CBC4F434F,Exploring Venus,3,3.6127975
+749A62B003A5,Exploring Venus,2,2.6060982
+1A855ABD33BD,Exploring Venus,4,4.295912
+0DF37DD497A2,Exploring Venus,2,3.0303485
+1A72E7E7F1F2,Exploring Venus,1,1.6848578
+04217B837E28,Exploring Venus,2,1.4773004
+2A53E83B0090,Exploring Venus,2,1.8576881
+8B2B8A57D84B,Exploring Venus,3,2.5046024
+40BDB6D6B9A7,Exploring Venus,6,4.7918463
+05E82CD3394E,Exploring Venus,2,2.0067606
+E88DDA2FB4EA,Exploring Venus,1,2.0191138
+2DABAC90201A,Exploring Venus,1,1.7863537
+D4CDA9866F61,Exploring Venus,4,3.7888727
+9F5DFC4C8BAE,Exploring Venus,1,1.6973611
+9F398ECA9C9B,Exploring Venus,5,3.6534863
+2826AD5F2F15,Exploring Venus,3,2.9184358
+93E94C3BFE5B,Exploring Venus,4,3.737711
+CB774DEF3A4B,Exploring Venus,5,4.416775
+2E67DBD40D46,Exploring Venus,1,2.0433211
+11D340267D98,Exploring Venus,3,3.1402678
+B7AE34990F95,Exploring Venus,2,1.7703221
+2D644290FFF5,Exploring Venus,1,1.1707835
+EE0229233F51,Exploring Venus,3,3.342598
+13C74967CE1B,Exploring Venus,2,2.235734
+3552B9EDEBFB,Exploring Venus,5,4.147175
+0F9DA543D852,Exploring Venus,3,2.278157
+46299FE45972,Exploring Venus,2,1.4857416
+496F3A8F4F7D,Exploring Venus,3,2.6834402
+91BE694E60E0,Exploring Venus,2,2.0670707
+7A0C11980EB8,Exploring Venus,3,3.113707
+C8CAD42290DE,Exploring Venus,3,2.4423344
+E6B9DA32FE13,Exploring Venus,2,2.6796904
+3713AC622BFF,Exploring Venus,1,1.8008403
+E97670F90297,Exploring Venus,2,1.9198878
+D2A667825CB4,Exploring Venus,2,1.6526723
+CCD30CE1E903,Exploring Venus,4,4.451046
+6680CFA0A5FA,Exploring Venus,2,2.2181845
+39EE8E717661,Exploring Venus,5,4.5951095
+15A4F9A6C915,Exploring Venus,2,1.9608829
+2A7755E94148,Exploring Venus,2,2.2975833
+A7B69F38FB55,Exploring Venus,2,1.7662936
+4660A7A9BCF1,Exploring Venus,4,3.207195
+47953D11C79C,Exploring Venus,2,2.5109744
+3085F5ECF4B0,Exploring Venus,2,2.2134757
+85255F76A261,Exploring Venus,5,4.3954067
+C33B92E8D3FE,Exploring Venus,2,2.3099885
+92909B8C3BF4,Exploring Venus,2,1.9776391
+8D3A48EC484D,Exploring Venus,4,3.508381
+8502CB843934,Exploring Venus,5,4.4774446
+F6F8929C3714,Exploring Venus,3,1.9232548
+42BDA16EAE34,Exploring Venus,4,4.348329
+C8D4EB858DA4,Exploring Venus,4,3.5111477
+38DD98A04439,Exploring Venus,3,2.562151
+CAD2B46606E7,Exploring Venus,2,1.7668635
+B181B21A4FA6,Exploring Venus,2,2.165538
+A3BB032558E2,Exploring Venus,1,2.2085404
+FEA33BCE1FB3,Exploring Venus,3,2.7183943
+51BB5D1E77E3,Exploring Venus,4,4.8669066
+AE0BBF382263,Exploring Venus,4,4.147052
+DF082C5AC45E,Exploring Venus,3,3.0163708
+09653E069EBC,Exploring Venus,3,2.5743709
+C196DA0C7688,Exploring Venus,2,2.1412659
+22C152CE5B3E,Exploring Venus,3,3.023015
+1CF48E3DD535,Exploring Venus,2,2.5899932
+D25A4384C575,Exploring Venus,2,1.7253565
+4EC695D24F3F,Exploring Venus,4,3.1741884
+0411A43FF828,Exploring Venus,2,2.674975
+190AFBD22BBF,Exploring Venus,4,3.3780193
+D8D1FA118E4A,Exploring Venus,3,2.5828938
+B89BB1FC1E1F,Exploring Venus,2,1.73524
+F76B24B4AB78,Exploring Venus,2,2.8532486
+C0897AC15921,Exploring Venus,1,1.7032726
+986C125C24A1,Exploring Venus,4,3.651482
+DFC04AA3DC98,Exploring Venus,3,2.9989743
+294873B8193A,Exploring Venus,3,2.405098
+001A03E06F3C,Exploring Venus,3,3.272792
+37D329C27338,Exploring Venus,2,2.2834296
+EC8FCCDB698A,Exploring Venus,2,2.2917047
+5386EFF0884C,Exploring Venus,4,3.077349
+67B4E798A5B4,Exploring Venus,1,4.49547
+B460B20EE678,Exploring Venus,2,2.7909546
+205A433D0CAC,Exploring Venus,4,3.6285727
+58EC9951A375,Exploring Venus,4,3.4879007
+A5C943C27546,Exploring Venus,3,2.7536142
+52A09816A434,Exploring Venus,4,3.7085185
+38F38B0E6F05,Exploring Venus,3,2.234766
+EAF6BCA737BD,Exploring Venus,2,2.2791078
+3BB9E5810173,Exploring Venus,3,3.7678986
+7BDF02EBF9F9,Exploring Venus,4,3.7201233
+91D11F2C76AE,Exploring Venus,3,3.1931462
+7804C4E627BF,Exploring Venus,1,1.5656134
+C39B288CDD5F,Exploring Venus,5,4.4279003
+477BCBA4035E,Exploring Venus,5,4.349019
+E8FFB338D140,Exploring Venus,3,2.2883816
+A8D21847EA6D,Exploring Venus,2,2.2879777
+1B593EED2F3A,Exploring Venus,3,2.6974576
+BDAAE2AE7BA8,Exploring Venus,2,1.9689782
+EA28BBD65C45,Exploring Venus,2,1.9540051
+45D591EAE2AE,Exploring Venus,3,3.0407672
+7704558907A5,Exploring Venus,4,3.2191591
+78F10D62A0DC,Exploring Venus,3,2.4774618
+DEFC668BAE6F,Exploring Venus,3,3.0258265
+8DECBFDC0EB8,Exploring Venus,3,3.6355972
+578C014A7BBE,Exploring Venus,1,1.5990976
+1ED5037C1462,Exploring Venus,5,3.6501746
+231FDA202B25,Exploring Venus,4,4.0582337
+A1D7774A54B4,Exploring Venus,3,2.4239442
+573D70F6E286,Exploring Venus,3,2.2574341
+E0D79BFFE76A,Exploring Venus,4,3.1184607
+85E7465A250B,Exploring Venus,3,2.4267251
+B6ADC9221B47,Exploring Venus,4,4.4966774
+3C9D9C9C1A16,Exploring Venus,2,2.7170138
+ECF8296772E9,Exploring Venus,1,1.4616437
+535408616BBE,Exploring Venus,2,2.1005285
+BB131B5518F6,Exploring Venus,3,4.633626
+2B573F9EF4B0,Exploring Venus,1,1.5852526
+13326EED1708,Exploring Venus,2,1.7009679
+EDD12BA31EE3,Exploring Venus,3,3.0920372
+13E31C8699DF,Exploring Venus,2,2.1564512
+B1366D129A19,Exploring Venus,3,3.1748102
+B9854217BB04,Exploring Venus,1,2.1485124
+3E2658E49362,Exploring Venus,4,3.6410627
+A282A18AA03D,Exploring Venus,2,2.0083141
+0B508FD837EF,Exploring Venus,5,4.0730047
+83810CEDAE01,Exploring Venus,4,3.8025217
+B15B3D1D9CB5,Exploring Venus,3,2.8352585
+B65ABA471638,Exploring Venus,3,2.416647
+6B4F37D30E7C,Exploring Venus,2,2.279796
+D85A53759452,Exploring Venus,4,3.8733358
+0E7310FC907B,Exploring Venus,1,3.6684637
+D7D3BE73AD5A,Exploring Venus,4,3.9324327
+F5DCF03AC48B,Exploring Venus,4,3.2861512
+1FB2C0AFFDA9,Exploring Venus,1,1.1939495
+912848EF6E5E,Exploring Venus,2,2.917575
+71DFA360D5EC,Exploring Venus,4,3.7272937
+575C00FBC60A,Exploring Venus,3,2.8199427
+AC1E6307E966,Exploring Venus,1,1.9965327
+A9C7F01DD5F9,Exploring Venus,3,2.408978
+254DB921E152,Exploring Venus,3,2.5248477
+85D4CB998D62,Exploring Venus,3,3.0094383
+B131205A86C4,Exploring Venus,5,4.72624
+FF30791C1A12,Exploring Venus,2,2.7280707
+0E49EB72AAA4,Exploring Venus,5,4.692092
+BFCB0275C205,Exploring Venus,3,2.9126782
+A615D47180DF,Exploring Venus,2,2.360948
+9C9B14A8CB1C,Exploring Venus,2,1.7282138
+63497CF4DD0D,Exploring Venus,3,4.0495853
+DC834BD755DD,Exploring Venus,3,2.7948818
+02F578DD1D0B,Exploring Venus,4,2.9957407
+844785BC63EE,Exploring Venus,3,2.4960136
+7146E1352BD8,Exploring Venus,6,4.416611
+684069E5CD53,Exploring Venus,3,2.4362936
+333E6442C28B,Exploring Venus,3,2.6522202
+2B70515BBC9E,Exploring Venus,3,2.3447447
+B1F0FEE0C6A2,Exploring Venus,2,2.3893232
+C3BAA9F367EA,Exploring Venus,4,4.058943
+679E08FE07E9,Exploring Venus,3,2.8175733
+DF764CB197A7,Exploring Venus,4,3.384212
+D54B7CC9CDD4,Exploring Venus,3,2.6058867
+17C8110957BA,Exploring Venus,4,4.0715504
+7E6236F28B06,Exploring Venus,2,2.1974015
+D2BF0D341FEF,Exploring Venus,2,2.2729769
+05B7173F6A11,Exploring Venus,4,4.3321867
+C8126FF37E55,Exploring Venus,5,4.737117
+DCB7655A11AC,Exploring Venus,2,1.670338
+B2426E4674E7,Exploring Venus,5,4.5711174
+3CEF69F60CAF,Exploring Venus,4,4.26039
+44DF080F942A,Exploring Venus,3,3.4490497
+01E2760617E5,Exploring Venus,4,3.8542187
+F1EEA3FC1490,Exploring Venus,1,1.1855226
+EF7631952FB3,Exploring Venus,3,2.4356723
+FF9684AB0131,Exploring Venus,3,2.8291693
+354B91E06CF0,Exploring Venus,3,2.5982504
+C932132C36D7,Exploring Venus,3,2.8413987
+83212281F410,Exploring Venus,3,3.2907794
+4200B5E4E9DF,Exploring Venus,2,2.0018282
+507CBD8E9670,Exploring Venus,1,3.0069456
+FA03BD616C6B,Exploring Venus,2,1.7233813
+B22F03F49B0E,Exploring Venus,2,2.4864068
+66CF61A7F865,Exploring Venus,3,2.7500753
+4B358CFBD575,Exploring Venus,2,2.3091688
+82B39D03262F,Exploring Venus,2,2.159912
+1D8FBF99975A,Exploring Venus,3,2.850605
+1065FF2AEEB9,Exploring Venus,6,4.9271116
+2AC4EE3FFE08,Exploring Venus,3,3.9396334
+DBCF8BAE6583,Exploring Venus,2,2.6822042
+0D359BCEE452,Exploring Venus,2,2.7921176
+2D35D2209C2C,Exploring Venus,2,1.8015741
+07ECEB4E4BE1,Exploring Venus,3,3.4212606
+5A9A37FD3820,Exploring Venus,4,4.2900968
+9A1E52D736D7,Exploring Venus,4,3.2375832
+3E914F66058C,Exploring Venus,6,4.6165295
+0B8634776EAF,Exploring Venus,3,1.9013085
+3953C5322348,Exploring Venus,2,2.1011562
+3193A59E5543,Exploring Venus,4,4.1632085
+099985A2A99C,Exploring Venus,2,2.214282
+6.48988E+11,Exploring Venus,3,3.0376515
+2C8EB67B3FC6,Exploring Venus,3,3.256226
+AD61576E5147,Exploring Venus,4,3.249637
+858751B7BB17,Exploring Venus,1,1.6273843
+D71BB1F79B84,Exploring Venus,3,3.0441558
+EE26DF6F6A1F,Exploring Venus,3,2.8389761
+F84A7FCFEF76,Exploring Venus,2,2.2816281
+DEDA58EE593E,Exploring Venus,2,1.4227288
+8B4FAFA150A8,Exploring Venus,2,1.7172956
+93E10E079796,Exploring Venus,3,2.0113792
+E063EB4DD769,Exploring Venus,3,2.6421843
+70FBC86A01C6,Exploring Venus,2,2.5521364
+16BC1308032A,Exploring Venus,2,2.5703135
+FA130E0C813E,Exploring Venus,3,3.4037619
+C405CB0C12D2,Exploring Venus,2,2.6481524
+3D3E4F0B74D2,Exploring Venus,2,4.533989
+187FEAAD43C6,Exploring Venus,3,2.5536077
+11254285786E,Exploring Venus,4,3.8519268
+41DAE20A16DF,Exploring Venus,4,3.73111
+0548DE784D69,Exploring Venus,2,1.9699658
+521EC94993B0,Exploring Venus,5,3.8898494
+AAD603BCE946,Exploring Venus,5,4.8115883
+CB44689F0ABE,Exploring Venus,4,4.8485727
+1F5803EA5DE5,Exploring Venus,4,3.23361
+2B48EAC02BF3,Exploring Venus,4,3.286032
+9A5ED3C1D48C,Exploring Venus,3,2.8662863
+6C3F752AFF5F,Exploring Venus,2,3.0134618
+920DC8B0BC4E,Exploring Venus,4,3.9924848
+AEA73706EE2E,Exploring Venus,3,3.082935
+905BDB331B7A,Exploring Venus,5,4.2766757
+57CE6ED06513,Exploring Venus,3,1.6760389
+E90D33CC0FD9,Exploring Venus,4,3.230072
+6024CD8AC300,Exploring Venus,3,2.8986351
+3EEBAD2DC744,Exploring Venus,1,2.0023708
+F494E7D49939,Exploring Venus,1,1.4390819
+1D620B5FACBD,Exploring Venus,3,2.6629465
+CDDCA15C29E7,Exploring Venus,3,2.6847057
+6A49432C3001,Exploring Venus,2,1.9796436
+530DFF66B6A7,Exploring Venus,4,3.586585
+65B514234689,Exploring Venus,4,4.8783727
+412AE089F07D,Exploring Venus,3,3.2215178
+B333D8C9BAE4,Exploring Venus,3,2.7907133
+1155F7A18D6C,Exploring Venus,1,2.222987
+627AF801730D,Exploring Venus,2,2.2750273
+5E295D2E7B76,Exploring Venus,1,1.9371358
+5738013BE785,Exploring Venus,4,3.6132472
+2AA5F0CAEC6A,Exploring Venus,3,4.192773
+1F07CBB60940,Exploring Venus,3,2.8721023
+957EE90E67F9,Exploring Venus,3,3.532119
+3B783778AA40,Exploring Venus,4,3.3027747
+57691ED21F01,Exploring Venus,2,1.6430732
+14F40F4EBB8F,Exploring Venus,4,4.488917
+EA3B8E4F74DB,Exploring Venus,2,2.1918173
+96E63F266368,Exploring Venus,5,4.545013
+9CA73E4BA19F,Exploring Venus,3,3.5470095
+9263362F551D,Exploring Venus,2,2.6509256
+997CE2289B8D,Exploring Venus,3,3.5268393
+A9F4A8BD9B2D,Exploring Venus,3,3.3018303
+A32A838D1C3F,Exploring Venus,2,2.624288
+DC29C39CC3E4,Exploring Venus,4,3.1533008
+77BED65EE51B,Exploring Venus,3,3.5388985
+636950C6D238,Exploring Venus,2,2.6317685
+A265F160CC51,Exploring Venus,3,2.4730916
+3C01D1FB2BBF,Exploring Venus,6,4.9538774
+95D1717166FC,Exploring Venus,3,3.054087
+7D5CCCA1F0B0,Exploring Venus,3,2.0082903
+FF21DC2805A9,Exploring Venus,3,3.9723604
+CF3453228C91,Exploring Venus,2,1.903272
+0B0C03A04CDF,Exploring Venus,3,2.8372157
+D8F41DDCA0E2,Exploring Venus,4,2.610769
+B58C0C13ED8B,Exploring Venus,4,3.3553078
+08EEB6CF8D36,Exploring Venus,2,2.2184381
+00F22B7F3998,Exploring Venus,5,4.194523
+964639CCF90C,Exploring Venus,1,2.5395594
+48D41DB0EFB6,Exploring Venus,4,4.393575
+FAFFAC27CA05,Exploring Venus,2,2.437157
+71CF98E09876,Exploring Venus,2,2.0264635
+D7D86FBF4358,Exploring Venus,3,3.285629
+2D7801A4C987,Exploring Venus,3,3.3501906
+99FB1D4C4F5A,Exploring Venus,2,1.7399383
+F25BA634ADDD,Exploring Venus,3,2.9032211
+D770021B732F,Exploring Venus,4,3.461498
+E71B7A5506B7,Exploring Venus,2,2.0151238
+D0B6CE1FA38E,Exploring Venus,1,1.7440306
+7955962D0624,Exploring Venus,3,2.0111494
+4A4A502DE26A,Exploring Venus,1,1.758558
+D6B40BD81818,Exploring Venus,2,1.7684801
+E5258AC6E3CF,Exploring Venus,2,1.9471222
+35DA1D474645,Exploring Venus,2,2.4573207
+E7BF5968CCDA,Exploring Venus,4,3.6413388
+2A82FA178ECB,Exploring Venus,2,1.6871998
+9C88FA75BF98,Exploring Venus,2,2.4090872
+DA8D2BFAC0EA,Exploring Venus,4,3.6086955
+A9D670ADCE41,Exploring Venus,3,2.1745543
+6D7F21FED149,Exploring Venus,4,3.664973
+A156FB0E388E,Exploring Venus,1,1.7841746
+AB0F4F1767F8,Exploring Venus,3,2.5078192
+E8C1C58F8A0A,Exploring Venus,2,3.297753
+B216794ACCCA,Exploring Venus,4,4.294515
+0885AF436778,Exploring Venus,4,4.006911
+E145EE17F740,Exploring Venus,4,2.9601288
+5B7F2C6B7B84,Exploring Venus,3,3.072024
+575829738D7F,Exploring Venus,2,2.1030319
+325B922888A7,Exploring Venus,2,2.6625533
+F61E4EF4B4D1,Exploring Venus,2,2.1942859
+21B6AF900F82,Exploring Venus,3,2.732536
+71AD22275AED,Exploring Venus,4,3.555494
+EB3398FD0FF5,Exploring Venus,4,4.8572364
+7EDFBE24CF70,Exploring Venus,3,3.8704453
+565B5C8E9B05,Exploring Venus,1,1.8183405
+0CD429B703F2,Exploring Venus,4,2.9709196
+35358FDEE12D,Exploring Venus,2,2.4764833
+7DA620B80EA3,Exploring Venus,4,3.6904511
+1.07007E+11,Exploring Venus,2,2.641982
+79E32F48A399,Exploring Venus,1,1.5317725
+F7B1482E1A33,Exploring Venus,4,4.0152836
+7491C8556CDC,Exploring Venus,2,2.5998275
+41E37DB7A063,Exploring Venus,4,2.8323374
+F8259E04E6A4,Exploring Venus,3,3.554511
+1010F320FABB,Exploring Venus,3,3.6888535
+E338F4985FCF,Exploring Venus,3,2.3782175
+C5503A712981,Exploring Venus,3,2.816183
+E0CF4993483B,Exploring Venus,1,1.756889
+A550B41E7CD7,Exploring Venus,4,4.3083086
+9224F001F074,Exploring Venus,2,2.6778703
+E49069AE274F,Exploring Venus,5,4.431581
+B0007528CB4A,Exploring Venus,3,2.5200624
+EB8B27A81300,Exploring Venus,4,3.9703066
+898FF484856E,Exploring Venus,4,3.9245253
+B8476CE22AF9,Exploring Venus,4,3.1006503
+1BC1E6EAB178,Exploring Venus,1,1.5654032
+58C0A6CCE89D,Exploring Venus,3,3.2480876
+8D3BE9EAB1D5,Exploring Venus,3,3.4915018
+BA8BE010BFC6,Exploring Venus,2,1.6065677
+4871C747C8BB,Exploring Venus,4,4.658598
+D376F0C62410,Exploring Venus,4,3.7700367
+AB59760867CE,Exploring Venus,2,2.2856097
+A0D8BDC24F96,Exploring Venus,4,4.2148023
+ABE633932976,Exploring Venus,3,3.6648548
+F6CB441E1EB5,Exploring Venus,3,3.2081714
+B1FAD06077ED,Exploring Venus,3,2.587741
+9A17574BAA2D,Exploring Venus,1,1.413456
+9F7BAFDB7636,Exploring Venus,1,2.4567454
+958BACFAF66B,Exploring Venus,2,2.6855526
+EDA297550E87,Exploring Venus,4,3.1987977
+61B7213740FC,Exploring Venus,2,2.7236316
+0F987B0C7169,Exploring Venus,3,1.6817983
+505316DE125D,Exploring Venus,4,2.8559575
+CF3FAB1B506C,Exploring Venus,3,3.3950639
+3DA81D432A0F,Exploring Venus,2,2.0302262
+D9E20EC397C6,Exploring Venus,2,2.5914047
+C0AD9ABE0540,Exploring Venus,4,3.018947
+C57E6EAB037F,Exploring Venus,4,4.849456
+3A240B2C1380,Exploring Venus,5,4.3792186
+3E6D1917A314,Exploring Venus,2,2.309534
+28ED24DB496C,Exploring Venus,3,2.727736
+476E07AEA488,Exploring Venus,1,1.5820643
+F01B0824E489,Exploring Venus,3,2.4465952
+B05A40461916,Exploring Venus,1,1.5756088
+CE120A8B4336,Exploring Venus,5,4.461589
+EC87B7CC98C4,Exploring Venus,3,4.179158
+C737906554AE,Exploring Venus,2,2.1125467
+3F0A1388CDCE,Exploring Venus,2,1.7349588
+D7A4DB22C8EB,Exploring Venus,3,2.641227
+82CD853B398D,Exploring Venus,5,4.821548
+FAB2E7DB60B1,Exploring Venus,4,3.09788
+6132BE5A1451,Exploring Venus,3,2.4323041
+71E646BD553B,Exploring Venus,3,3.1879847
+39BA457D842C,Exploring Venus,3,2.8550024
+C7142A26576B,Exploring Venus,3,2.6834214
+4DCE9956E3DE,Exploring Venus,5,4.1886296
+1C41622B0A7A,Exploring Venus,3,2.3447032
+65F5C8D8AAEC,Exploring Venus,2,2.6560752
+4F51DB73DF1E,Exploring Venus,4,3.176583
+52293439CC0D,Exploring Venus,2,2.3912058
+00C819ADE423,Exploring Venus,4,4.038219
+0E424AAB5B39,Exploring Venus,1,2.4570098
+D04FFF579D2D,Exploring Venus,1,1.8151833

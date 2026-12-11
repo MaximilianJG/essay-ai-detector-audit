@@ -1,0 +1,103 @@
+# Fixed BEFORE any Pangram spending. Changing it after the main batch = new experiment.
+seed: 1710
+
+data:
+  persuade_csv: data/human/persuade_download/persuade_train.download
+  min_words: 200
+  max_words: 500
+  # Split by prompt so the detector can't learn topics. One independent + one source-based each.
+  val_prompts: ["Community service", "The Face on Mars"]
+  test_prompts: ["Phones and driving", "Exploring Venus"]
+
+generator:
+  model: mlx-community/Qwen3.5-4B-4bit
+  temperature: 0.7
+  top_p: 0.95
+  max_tokens: 900
+
+# Different model family, never used for training: tests whether our detector generalizes.
+unseen_generator:
+  model: mlx-community/Llama-3.2-3B-Instruct-4bit
+  temperature: 0.7
+  top_p: 0.95
+  max_tokens: 900
+
+sizes:
+  pilot:   {train_ai: 300, val_ai: 60,  test_ai: 100, attack_n: 50}
+  full:    {train_ai: 672, val_ai: 150, test_ai: 200, attack_n: 200, train_attack_n: 300, train_attack_n_llm: 150}
+  # train_ai cut 1000 -> 672 on 2026-12-07 19:30 for time (decided before any full-stage results)
+  # human essays: train = as many as AI (paired by prompt), val/test = all in-range essays
+
+detector:
+  base: distilbert/distilbert-base-uncased
+  max_len: 512
+  epochs: 2
+  lr: 3.0e-5
+  batch_size: 16
+  target_fpr: 0.01
+  v2_held_out: [paraphrase]   # attack family never shown to the robust detector v2
+  # v3 ("diverse"), recorded 2026-12-07 ~19:45 BEFORE any v3 result and before v1/v2 full results:
+  # v2 data + more varied human writing + formal AI text + short windows; paraphrase still held out.
+  # TOEFL and college essays are NEVER trained on (test only).
+  v3:
+    short_persuade_max_words: 199     # add ALL train-prompt PERSUADE essays of 50-199 words (human)
+    cs224n: true                      # + CS224N abstracts: 145 human, 290 GPT-3 (AI); train only
+    window_words: 120                 # + one random 120-word window per long essay ...
+    window_share_ai: 1.0              # ... for every long AI training essay
+    balance: windows                  # human windows added until human total == AI total
+    epochs: 2
+  # Per-population thresholds (step 18): seeded 50/50 split of each external population (TOEFL,
+  # college); thresholds set on half A at 1% and 5% FPR, all numbers reported on half B only.
+  population_threshold_fprs: [0.01, 0.05]
+  # Tool abstains ("Can't judge") below this length or on non-essay / non-English input.
+  abstain_min_words: 150
+
+attacks:
+  temperature: [1.0, 1.3]
+  paraphrase: [light, strong]
+  typos: [0.005, 0.02]
+
+pangram:
+  # 8 cells (human, clean AI, 6 attack x dose), paired parents across AI cells
+  pilot_per_cell: 5          # 8 x 5 = 40 checks
+  determinism_repeats: 1     # one cached text re-sent once to test repeatability
+  main_cells:                # fixed 2026-12-07 evening, BEFORE any main-batch spending (260 checks)
+    attack_parents: 10       # 10 new paired parents x (clean + 6 attack cells) = 70 -> 15/cell with pilot
+    llama: 30                # unseen model
+    toefl_human: 40          # non-native writers (short)
+    toefl_gpt4: 20           # GPT-4-polished TOEFL (AI-assisted)
+    college_human: 30        # polished adult human writing
+    persuade_ell: 40         # test-prompt students, English learners
+    persuade_not_ell: 30     # test-prompt students, not English learners
+  # Cost cut, 2026-12-07 ~19:35, decided by the user BEFORE any of these cells' results existed:
+  # the account ran out after 76 main checks; $5 more buys ~38. Keep the first k items of each
+  # committed draw above; TOEFL human runs before college. Cells set to 0 are dropped.
+  main_cells_final:
+    llama: 6                 # already cached
+    toefl_human: 20
+    toefl_gpt4: 0
+    college_human: 20        # outcome: credit ran out after 11 of 20 (402); reported as n = 11
+    persuade_ell: 0
+    persuade_not_ell: 0
+  sample_from_stage: pilot   # attacked parents come from the first attack_n test AI essays
+  pilot_checks: 40
+  main_checks: 260           # hard cap = pilot + repeats + main = 301
+
+# ASAP-AES (Hewlett Foundation / Kaggle 2012), held-out student essays from a NEW source. TEST ONLY.
+# Downloaded by the user; Kaggle rules forbid redistribution -> git-ignored, excluded from the zip.
+# Fixed 2026-12-07 ~20:15, before any ASAP scoring.
+asap:
+  file: data/human/asap/original/training_set_rel3.tsv
+  sets: [1, 2]            # 1: letter on computers (grade 8, score 2-12); 2: library censorship (grade 10, 1-6)
+  min_words: 200
+  max_words: 500
+  n_per_set: 300          # seeded sample per set
+  # Anonymisation placeholders (@CAPS1, @PERSON2, ...) are replaced with ordinary words by a fixed
+  # mapping (type -> list, index -> list[(index - 1) % len]) in scripts/20_asap_eval.py.
+
+# Detector used by the local web page. v2 has the lowest false-alarm rate in scope (1.2% PERSUADE test,
+# 0.3% ASAP); false accusation is the costliest error for this use. Chosen 2026-12-07 20:27 from the
+# results tables (a product choice, not a test-set-tuned number: all three versions are reported).
+app:
+  detector: v2_full
+

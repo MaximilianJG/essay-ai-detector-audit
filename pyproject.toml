@@ -1,0 +1,26 @@
+[project]
+name = "humanizer-audit"
+version = "0.1.0"
+description = "CPSC 1710 final project: how cheaply can AI text evade DistilBERT and Pangram detectors?"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch",
+  "transformers",
+  "datasets",
+  "accelerate",
+  "mlx-lm",
+  "scikit-learn",
+  "pandas",
+  "numpy",
+  "matplotlib",
+  "pyyaml",
+  "python-dotenv",
+  "requests",
+  "tqdm",
+  "statsmodels",
+  "fastapi",
+  "uvicorn",
+  "pytest",
+  "sentence-transformers",
+  "markdown",
+]

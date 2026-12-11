@@ -1,0 +1,15 @@
+{
+  "stage": "full",
+  "variant": "v2",
+  "model_dir": "models/distilbert_v2_full",
+  "threshold": 0.0017132911598309875,
+  "window_threshold": 0.2665489912033081,
+  "n_val_windows": 5762,
+  "val_auroc": 0.9999120637537785,
+  "val_fpr": 0.00989282769991756,
+  "val_tpr": 1.0,
+  "n_train": 3144,
+  "n_train_ai": 1572,
+  "n_val_human": 1213,
+  "n_val_ai": 150
+}

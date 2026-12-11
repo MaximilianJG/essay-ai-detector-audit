@@ -1,0 +1,14 @@
+# Local environment, models and large/private data (see README for downloads)
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+.env
+.env.*
+data/processed/
+data/human/persuade_download/
+data/human/asap/
+data/demo/
+report/submission_code.zip
+report/report.html
+.DS_Store

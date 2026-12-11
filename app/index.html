@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essay check: AI detector + writing quality (local)</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #191919; --ink2: #5c5c5c; --rule: #e4e4e4;
+    --accent: #257de0; --ai: #c2410c; --mixed: #b45309; --human: #15803d;
+    --hl: 194, 65, 12;  /* highlight rgb for AI-looking sections */
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  header { padding: 22px 32px 6px; }
+  header h1 { margin: 0; font-size: 22px; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; color: var(--ink2); font-size: 14px; }
+  main { display: grid; grid-template-columns: minmax(360px, 1fr) minmax(420px, 1.1fr); gap: 20px; padding: 16px 32px 32px; align-items: start; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; }
+  .card + .card { margin-top: 14px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--ink2); margin: 0 0 10px; font-weight: 600; }
+  textarea { width: 100%; min-height: 420px; resize: vertical; border: 1px solid var(--rule); border-radius: 8px; padding: 12px; font: 15px/1.55 Georgia, serif; color: var(--ink); }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+  button { font: inherit; border-radius: 8px; border: 1px solid var(--rule); background: #fff; padding: 7px 12px; cursor: pointer; }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; padding: 8px 18px; }
+  button:disabled { opacity: 0.5; cursor: wait; }
+  select, label { font-size: 14px; color: var(--ink2); }
+  .muted { color: var(--ink2); }
+  .small { font-size: 13px; }
+  .verdict { display: flex; align-items: baseline; gap: 14px; }
+  .verdict .big { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; }
+  .v-AI { color: var(--ai); } .v-Mixed { color: var(--mixed); } .v-Human { color: var(--human); } .v-Abstain { color: var(--ink2); }
+  .bar { position: relative; height: 10px; background: #eef0f3; border-radius: 99px; margin: 14px 0 4px; }
+  .bar .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 99px; background: var(--ink); }
+  .bar .tick { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--accent); }
+  .scale { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink2); }
+  .qscore { font-size: 44px; font-weight: 700; letter-spacing: -0.03em; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  td { padding: 6px 0; border-top: 1px solid var(--rule); vertical-align: middle; }
+  td.v { text-align: right; width: 70px; font-variant-numeric: tabular-nums; }
+  td.pbar { width: 140px; padding-left: 14px; }
+  .pct { height: 6px; background: #eef0f3; border-radius: 99px; position: relative; }
+  .pct i { position: absolute; top: -3px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid #fff; transform: translateX(-6px); }
+  td.pn { width: 54px; text-align: right; color: var(--ink2); font-size: 12px; }
+  .text { font: 15px/1.65 Georgia, serif; white-space: pre-wrap; max-height: 420px; overflow: auto; }
+  .text mark { background: rgba(var(--hl), 0.16); border-bottom: 2px solid rgba(var(--hl), 0.65); color: inherit; padding: 1px 0; }
+  .warn { background: #fff7e6; border: 1px solid #f2d39b; border-radius: 8px; padding: 8px 12px; margin-top: 8px; font-size: 14px; }
+  .warn::before { content: "⚠ "; }
+  .note { white-space: pre-wrap; font-size: 14px; }
+  .legend { display: inline-block; width: 22px; height: 10px; vertical-align: middle; background: rgba(var(--hl), 0.16); border-bottom: 2px solid rgba(var(--hl), 0.65); margin-right: 6px; }
+  footer { padding: 0 32px 28px; color: var(--ink2); font-size: 13px; max-width: 1100px; }
+  .empty { color: var(--ink2); padding: 30px 0; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Essay check: AI detector + writing quality</h1>
+  <p>Runs only on this computer. <b>Scope: US grade 6–12 argumentative essays, 150+ words, in English.</b>
+     Outside that it answers “Can't judge”. (CPSC 1710 project, research use.)</p>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>Essay</h2>
+      <textarea id="text" placeholder="Paste an essay (200–500 words works best)…"></textarea>
+      <div class="row">
+        <label>Writer's grade
+          <select id="grade"><option value="">unknown</option>
+            <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select>
+        </label>
+        <label><input type="checkbox" id="fb"> Teacher-style feedback (local LLM, ~10 s)</label>
+      </div>
+      <div class="row">
+        <button class="primary" id="go">Analyze</button>
+        <span class="muted small">Examples from unseen test prompts:</span>
+        <button data-ex="human">Student</button><button data-ex="ai">Qwen (AI)</button><button data-ex="llama">Llama (AI, unseen)</button>
+      </div>
+      <p class="muted small" id="exinfo"></p>
+    </div>
+  </section>
+  <section id="out"><div class="card empty">Results appear here.</div></section>
+</main>
+<footer id="foot">
+  <b>Limits.</b> The detector was trained on PERSUADE student essays versus essays from one AI model (Qwen3.5-4B). It catches AI essays well,
+  but it is unreliable outside that setting<span id="limits"></span>. Never use a score like this as proof that someone used AI.
+  The quality score predicts a teacher's 1–6 holistic grade and is only meaningful for argumentative essays.
+</footer>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const pct = x => (100 * x < 1 ? (100 * x).toFixed(2) : (100 * x).toFixed(0)) + '%';
+
+async function analyze() {
+  const text = $('#text').value.trim();
+  if (!text) return;
+  $('#go').disabled = true; $('#go').textContent = 'Analyzing…';
+  try {
+    const r = await fetch('/api/analyze', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({text, grade: $('#grade').value || null, want_feedback: $('#fb').checked})});
+    const d = await r.json();
+    if (d.error) throw new Error(d.error);
+    render(text, d);
+  } catch (e) { $('#out').innerHTML = `<div class="card warn">${esc(String(e))}</div>`; }
+  $('#go').disabled = false; $('#go').textContent = 'Analyze';
+}
+
+function render(text, d) {
+  const t = d.detector.threshold;
+  const verdictText = {AI: 'Likely AI-written', Mixed: 'Partly AI-looking', Human: 'Likely human-written',
+                       "Can't judge": "Can't judge"}[d.verdict];
+  const icon = {AI: '●', Mixed: '◐', Human: '○', "Can't judge": '?'}[d.verdict];
+  const vcls = d.verdict === "Can't judge" ? 'Abstain' : d.verdict;
+  let html = `<div class="card"><h2>AI detection</h2>
+    <div class="verdict"><span class="big v-${vcls}">${icon} ${verdictText}</span></div>
+    ${d.abstain_reason ? `<p class="small">${esc(d.abstain_reason)} The scores below are shown for transparency only.</p>` : ''}
+    <div class="bar" title="AI probability ${pct(d.p_ai)}; threshold ${pct(t)}">
+      <div class="fill" style="width:${(100*d.p_ai).toFixed(1)}%"></div>
+      <div class="tick" style="left:${(100*t).toFixed(1)}%"></div></div>
+    <div class="scale"><span>AI probability <b>${pct(d.p_ai)}</b></span><span>flagged above ${pct(t)} (blue line)</span></div>
+    <p class="small muted">${d.n_windows_flagged} of ${d.n_windows} sections look AI-written · threshold set for 1% false alarms on validation essays · detector ${d.detector.name}</p>
+    ${d.warnings.map(w => `<div class="warn">${esc(w)}</div>`).join('')}</div>`;
+  if (d.quality) {
+    html += `<div class="card"><h2>Writing quality</h2>
+      <div class="verdict"><span class="qscore">${d.quality.score.toFixed(1)}</span><span class="muted">/ 6 predicted teacher score</span></div>
+      <p class="small muted">Trained on ~12,000 teacher-graded essays. On unseen prompts it agrees with teachers at QWK ${d.quality.qwk?.toFixed(2) ?? '–'}
+      (essay length alone: ${d.quality.baseline_qwk?.toFixed(2) ?? '–'}); typical error ±${d.quality.mae?.toFixed(1) ?? '–'} points.</p>
+      <table>${d.indicators.map(i => `<tr><td>${i.label}</td><td class="v">${i.value ?? '–'}</td>
+        <td class="pbar">${i.percentile == null ? '' : `<div class="pct" title="percentile ${i.percentile.toFixed(0)}"><i style="left:${i.percentile}%"></i></div>`}</td>
+        <td class="pn">${i.percentile == null ? '' : 'p' + i.percentile.toFixed(0)}</td></tr>`).join('')}</table>
+      <p class="small muted">Percentile = where this essay sits among real students (${esc(d.grade_reference)}). Higher is not always better.</p>
+      ${d.feedback ? `<h2 style="margin-top:14px">Teacher-style feedback (local LLM, unvalidated)</h2><div class="note">${esc(d.feedback)}</div>` : ''}</div>`;
+  }
+  html += `<div class="card"><h2>Sections</h2><p class="small muted"><span class="legend"></span>looks AI-written (section score above its own 1% false-alarm threshold)</p>
+    <div class="text">${d.segments.map((s, k) => esc(text.slice(k ? d.segments[k - 1].end : 0, s.start)) +
+      (s.flagged ? `<mark title="section score ${pct(s.score)}">${esc(text.slice(s.start, s.end))}</mark>`
+                 : esc(text.slice(s.start, s.end)))).join('')}</div></div>`;
+  $('#out').innerHTML = html;
+}
+
+$('#go').onclick = analyze;
+// ?example=human|ai|llama loads and analyzes an unseen test essay on open (for demos / screenshots)
+const ex = new URLSearchParams(location.search).get('example');
+if (ex) setTimeout(() => document.querySelector(`[data-ex="${ex}"]`)?.click(), 50);
+fetch('/api/info').then(r => r.json()).then(d => {
+  const L = d.limits || {}, parts = [];
+  if (L.college_human) parts.push(`${L.college_human.flagged} of ${L.college_human.n} real college admission essays`);
+  if (L.toefl_human) parts.push(`${L.toefl_human.flagged} of ${L.toefl_human.n} short essays by non-native writers (TOEFL)`);
+  if (L.human) parts.push(`${L.human.flagged} of ${L.human.n} real student essays on new prompts`);
+  if (parts.length) $('#limits').textContent = `: in our tests (${d.detector}) it wrongly flagged ` + parts.join(', ');
+});
+document.querySelectorAll('[data-ex]').forEach(b => b.onclick = async () => {
+  const d = await (await fetch('/api/example?kind=' + b.dataset.ex)).json();
+  $('#text').value = d.text; $('#grade').value = d.grade || '';
+  $('#exinfo').textContent = `Loaded: ${{human: 'real student essay', ai: 'Qwen essay (AI)', llama: 'Llama essay (AI, model never seen in training)'}[d.source]} · prompt "${d.prompt}"`;
+  analyze();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+source,label,mean_nll,sd_nll
+college_gpt3,1,2.058,2.336
+college_human,0,2.962,2.911
+llama,1,1.161,1.615
+persuade,0,2.84,2.808
+qwen,1,1.328,1.597
+toefl_gpt4,1,2.545,2.609
+toefl_human,0,2.58,2.423

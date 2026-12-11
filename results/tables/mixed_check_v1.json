@@ -1,0 +1,32 @@
+{
+  "control": {
+    "n": 50,
+    "verdicts": {
+      "Human": 48,
+      "Mixed": 1,
+      "AI": 1
+    },
+    "flagged_any (AI or Mixed)": [
+      0.04,
+      0.011038652660826577,
+      0.13460337877954667
+    ],
+    "ai_words_highlighted_mean": NaN,
+    "human_words_highlighted_mean": 0.034088428507482546
+  },
+  "mixed": {
+    "n": 50,
+    "verdicts": {
+      "Human": 19,
+      "Mixed": 19,
+      "AI": 12
+    },
+    "flagged_any (AI or Mixed)": [
+      0.62,
+      0.4815019502239357,
+      0.7413740415742278
+    ],
+    "ai_words_highlighted_mean": 0.5164452925535036,
+    "human_words_highlighted_mean": 0.08712220813149342
+  }
+}
